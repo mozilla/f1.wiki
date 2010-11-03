@@ -8,13 +8,13 @@ This API is experimental and provided to gather feedback from website authors ar
 
 ## API
 
-navigator.mozilla.labs.share(*options*)
+**navigator.mozilla.labs.share(*options*)**
 
 The options argument is an object that can contain the following values:
 
-title: a title for the shared link, defaults to the page title
-url: a url to share, defaults to the page url
-thumbnail: a publicly accessible thumbnail image, default is a thumbnail of the page
+* title: a title for the shared link, defaults to the page title
+* url: a url to share, defaults to the page url
+* thumbnail: a publicly accessible thumbnail image, default is a thumbnail of the page
 
 **Example usage**
 
