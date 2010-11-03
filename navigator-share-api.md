@@ -18,8 +18,8 @@ thumbnail: a publicly accessible thumbnail image, default is a thumbnail of the 
 
 **Example usage**
 
-navigator.mozilla.labs.share({'title':'this is a test!',
+```javascript
+  navigator.mozilla.labs.share({'title':'this is a test!',
         'url': 'http://shane.caraveo.com',
         'thumbnail':'http://www.gravatar.com/avatar/168d158bd7f3f8185d917b26bfce8ab3.png'})
-
-
+```
