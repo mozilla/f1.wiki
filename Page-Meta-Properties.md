@@ -145,6 +145,8 @@ Currently the Facebook Open Graph is the only system which offers a site name at
 
 ### Standard element types that work with F1
 
+For fuzzy definitions of "standard".
+
 ```html
 <head>
   <link rel="canonical" href="http://f1.mozillamessaging.com/"/>
@@ -155,6 +157,8 @@ Currently the Facebook Open Graph is the only system which offers a site name at
         content="F1 is a browser extension that allows you to share links in a
                  fast and fun way. Share links from within the browser, from any
                  webpage, using the same services you already know and love."/>
+
+  <link rel="image_src" href="http://f1.mozillamessaging.com/i/f1LogoVert.png"/>
 </head>
 ```
 
