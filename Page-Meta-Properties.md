@@ -127,6 +127,16 @@ Thumbnail images allow the content provider to choose the image that will be rep
 </head>
 ```
 
+[Google Chrome](http://www.google.com/chrome/intl/en/webmasters-faq.html#customshortcuts)
+
+```html
+  <head>
+    <link rel="icon" href="http://f1.mozillamessaging.com/i/f1LogoVert.png" sizes="32x32"/>
+    <link rel="icon" href="http://f1.mozillamessaging.com/i/f1LogoVert48x48.png" sizes="48x48"/>
+  </head>
+```
+
+
 ## Site Name Formatting
 
 Currently the Facebook Open Graph is the only system which offers a site name attribute.  This allows the interface to use a site name instead of the domain name of the page being shared.  e.g. "Your link from IMDB has been shared with Facebook" instead of "Your link from www.imdb.com has been shared with Facebook".
@@ -185,10 +195,12 @@ For fuzzy definitions of "standard".
 
 ```html
   <head>
-    <meta name="application-name" content="Gmail"/>
-    <meta name="description" content="Google's approach to email"/>
-    <meta name="application-url" content="http://www.gmail.com"/>
-    <link rel="icon" href=gmail_32x32.png sizes="32x32"/>
-    <link rel="icon" href=gmail_48x48.png sizes="48x48"/>
+    <meta name="application-name" content="F1 by Mozilla Labs"/>
+    <meta name="description" 
+               content="F1 is a browser extension that allows you to share links in a
+                 fast and fun way. Share links from within the browser, from any
+                 webpage, using the same services you already know and love."/>
+    <meta name="application-url" content="http://f1.mozillamessaging.com/"/>
+    <link rel="icon" href="http://f1.mozillamessaging.com/i/f1LogoVert.png" sizes="32x32"/>
   </head>
 ```
