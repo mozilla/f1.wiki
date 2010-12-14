@@ -98,7 +98,8 @@
 * Statistics blog post
 
 * investigate restart-less add-on
-* Make f1 useable in Thunderbird
+* Make F1 useable in Thunderbird
+* investigate posting to multiple accounts at the same time
 
 * server improvements: async server.
 * server improvements: own url shortener?
