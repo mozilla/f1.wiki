@@ -74,15 +74,15 @@
 
 
 
+# Work out a better standard share icon
 
-# Work out common share icon
+* Blog about the various share icons and issues we see with it currently - Andy
+* Talk about the icons tried for F1
+* Discuss the confusion with users seen during testing, some of this is due to being an extension and not necessarily a problem with having a standard icon
 
-* Andy
-* add F1 logo in the share frame so users know where the feature came from/what
-  to tell others.
-* Update f1 home page image -- the top one shows twitter with the link
-  under the title, but we have since then removed showing the link in that area,
-  and Accounts is now on the far left.
+# Create an F1 share icon for the toolbar button
+
+* The current standard-ish share icon isn't recognizable so we might as well have a branded icon - Andy
 
 # Analytics release
 
@@ -104,9 +104,6 @@
 
 * Automated tests
 
-* Jen: how would she do it: When configuring Gmail account, it says that F1 is looking for four things from my Google account.
-  The fourth is "Gmail". What does that mean? Does it mean "Gmail address (if different from Google account")
-
 * What if bitly breaks? reaches API limits? Make sure error mentions bitly api thing. - shane/James
   This page: http://code.google.com/p/bitly-api/wiki/ApiBestPractices#HTTP_Response_Status_Codes
   seems to indicate we will get a status 200, but the json response's status_code
@@ -114,13 +111,7 @@
 
 * Alerts for server having problems, tracebacks in error logs. - Gozer
 
-* Add support for google app domains (#5) - Shane BE work
-
 * JS error tracebacks/server pings. - James
-
-* If redo video:
-  * make it clear do not have to login in every time
-  * user test the video
 
 * automated xpi build for AMO that increments version number.
 
