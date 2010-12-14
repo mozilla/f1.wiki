@@ -1,3 +1,5 @@
+# Tasks
+
 # Better settings/choice release
 
 * Figure out prod oauth problems for Google Apps/Yahoo - Shane
@@ -44,6 +46,7 @@
 ## optional settings release work
 
 * Figure out stats gathering for third party calls. - Mark
+* If type a message in one service, if switch tabs, carry the message over to next tab.
 * autocomplete for twitter names
 * typing d name in twitter does a direct message, we should do the same?
 * FE perf - James
