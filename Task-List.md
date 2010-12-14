@@ -3,9 +3,7 @@
 # Better settings/choice release
 
 * Figure out prod oauth problems for Google Apps/Yahoo - Shane
-* Tee up the blog post(s) - Andy
 * Possible fixes due to user testing, consider adding in another provider?
-* Shoot for a mid-week release next week.
 
 # Process Improvements
 
