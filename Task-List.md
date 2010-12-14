@@ -45,6 +45,7 @@
 
 ## optional settings release work
 
+* Put in logging to try to catch problems with Yahoo oauth failures? Saw weird things on staging - Shane
 * Figure out stats gathering for third party calls. - Mark
 * If type a message in one service, if switch tabs, carry the message over to next tab.
 * Disable autocomplete for Yahoo? Or figure out how to do it.
