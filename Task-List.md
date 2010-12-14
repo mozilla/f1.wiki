@@ -97,6 +97,8 @@
     * opt out metrics pref.
 * Statistics blog post
 
+* investigate restart-less add-on
+
 * server improvements: async server.
 * server improvements: own url shortener?
 * server improvements: better tests with real oauth calls?
