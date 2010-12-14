@@ -47,10 +47,11 @@
 
 * Put in logging to try to catch problems with Yahoo oauth failures? Saw weird things on staging - Shane
 * Figure out stats gathering for third party calls. - Mark
-* If type a message in one service, if switch tabs, carry the message over to next tab.
-* Disable autocomplete for Yahoo? Or figure out how to do it.
-* Mixed secure/insecure warning on first click of share button after install (on staging)
-* autocomplete for twitter names
+* If type a message in one service, if switch tabs, carry the message over to next tab. - James
+
+* Disable autocomplete for Yahoo? Or figure out how to do it. Also, make sure Google Apps for domains uses a separate autocomplete than Gmail - James
+* Mixed secure/insecure warning on first click of share button after install (on staging) - James
+* autocomplete for twitter names?
 * typing d name in twitter does a direct message, we should do the same?
 * FE perf - James
   * appcache
