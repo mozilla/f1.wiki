@@ -32,8 +32,7 @@ The user tries to do a share, but the oauth info expired/was revoked.
 
 * Panel should close
 * Panel remembers any half-formed data, as per the "Panel form data" rules below.
-
-The state of a panel being opened or close will not be remembered between tab selections. However, since form data will be remembered, the user will be able to click the F1 button and get right back to the share flow.
+* Extension remembers which tabs have the panel open, and open the panel if that tab gains focus again.
 
 ## Panel form data
 
