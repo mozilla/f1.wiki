@@ -99,6 +99,8 @@
 * Make F1 useable in Thunderbird
 * investigate posting to multiple accounts at the same time
 
+* use our own link shortener
+
 * server improvements: async server.
 * server improvements: own url shortener?
 * server improvements: better tests with real oauth calls?
