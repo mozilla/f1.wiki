@@ -28,6 +28,7 @@
   * LinkedIn production key
 * Bug fixes
   * Send through linked in, panel closes, reopen panel, dropdowns not work? - James
+    * Hmm, is the panel getting properly destroyed? Is it keeping a cache after send?
   * No server message - James
   * Sending to groups for all - James
   * base64 processing/sending in email - James
