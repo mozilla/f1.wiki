@@ -27,6 +27,7 @@
 * Set up shadow prod server.
   * LinkedIn production key
 * Bug fixes
+  * Send through linked in, panel closes, reopen panel, dropdowns not work? - James
   * No server message - James
   * Sending to groups for all - James
   * base64 processing/sending in email - James
