@@ -60,7 +60,7 @@
     * FF Product
     * Any lessons to learn from Account Manager, how to work better with FF?
 * Likely tech work
-    * l8n story - how the code manages localizations, how the localizers provide the localizations...
+    * l11n story - how the code manages localizations, how the localizers provide the localizations...
     * Store OAuth tokens in localStorage/send in API calls.
     * Appcache
     * Async server stuff. What does this *mean*?
