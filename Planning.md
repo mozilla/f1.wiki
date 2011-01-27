@@ -8,13 +8,14 @@
 * Does it make sense in fennec/android service?
 
 ## Possible metrics to track:
-    * # average daily users (ADU): unique sharers per day, week, month.
-    * # active users: twice today, week, month.
-    * # of the people who shared, what is the average # of things shared per day, week, month.
-    * # of people became f1 users from what sources?
-    * # of lost accounts? What is a lost account? No share in 30 days.
-    * # of session resets? Only if we do not switch local storage of OAuth. At least look at changing the 30 day limit.
-    * # links shared by F1 as total of links shared on service per day, week, month? Need to read tweets for this one.
+
+* # average daily users (ADU): unique sharers per day, week, month.
+* # active users: twice today, week, month.
+* # of the people who shared, what is the average # of things shared per day, week, month.
+* # of people became f1 users from what sources?
+* # of lost accounts? What is a lost account? No share in 30 days.
+* # of session resets? Only if we do not switch local storage of OAuth. At least look at changing the 30 day limit.
+* # links shared by F1 as total of links shared on service per day, week, month? Need to read tweets for this one.
 
 ## Immediate Panel UI
 
