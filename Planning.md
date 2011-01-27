@@ -1,66 +1,60 @@
 ## Broader Goals
 
-### Strategic
+* Really large number of users or outsized influence: have impact.
+    * FF uptake is an effective path for that goal.
+* Focus less on things that just work in add-on case.
+  * So don't need to get more people to get to the f1 download page.
+* How to address long tail of sharing, and get web sites to use it.
+* Does it make sense in fennec/android service?
 
-* Make sharing easier, in line with Mozilla values.
-* Show how Mozilla can provide a web service, not just a client software company.
-* Basic UI should be usable by web sites.
-* Browsers should be able to provide better integration/upgrade the experience.
-    * Web site integration has fragile UI.
-    * Depends on web site integration.
-* Figure out a long tail strategy for share sites (important for FF uplift).
-
-### Tactical
-
-* Hone the UI in the add-on.
-* Evangelize the add-on.
-    * Set a target for the add-on.
-    * Metrics to track:
-        * number average daily users (ADU): unique sharers per day, week, month.
-        * number active users: twice today, week, month.
-        * number of the people who shared, what is the average # of things shared per day, week, month.
-        * number of people became f1 users from what sources?
-        * number of lost accounts? What is a lost account? No share in 30 days.
-        * number of session resets? Only if we do not switch local storage of OAuth. At least look at changing the 30 day limit.
-        * number links shared by F1 as total of links shared on service per day, week, month? Need to read tweets for this one.
-* Uptake into FF.next as competitive feature, allow Mozilla to adjust to more services.
-* Push into other browsers via addons.
-* Push websites to integrate, push on APIs.
-* Use as a real world integration for other Mozilla services.
-
+## Possible metrics to track:
+    * # average daily users (ADU): unique sharers per day, week, month.
+    * # active users: twice today, week, month.
+    * # of the people who shared, what is the average # of things shared per day, week, month.
+    * # of people became f1 users from what sources?
+    * # of lost accounts? What is a lost account? No share in 30 days.
+    * # of session resets? Only if we do not switch local storage of OAuth. At least look at changing the 30 day limit.
+    * # links shared by F1 as total of links shared on service per day, week, month? Need to read tweets for this one.
 
 ## Immediate Panel UI
 
-* Set up shadow prod server. - Gozer
-* Test new version directory deployment, LinkedIn production key - Gozer/Shane/James
-* Bug fixes
-  * Panel resizing - Shane
-  * No server message - James
-  * Sending to groups for all - James
-  * Confirm autocomplete works - James
-  * base64 processing/sending in email - James
 * F1 homepage update - Andy
 * New video - Andy
 * User testing - Andy
-* Start generating the the new stats now to compare. - Shane/Gozer
+  * Basic sharing
+  * New dropdown stuff.
+* Set up shadow prod server.
+  * LinkedIn production key
+* Bug fixes
+  * No server message - James
+  * Sending to groups for all - James
+  * base64 processing/sending in email - James
+* Start generating the the new stats now to compare based on existing data. - Shane/Gozer
   * Emails need specialized URLs
   * Look at referrers
-  * Update /stats page to show the new metrics.
+  * Update /stats page to show the new metrics/use gozer's reporting tool.
 
-## Envangelize/Marketing
+## Improving the user experience
 
 * Track user funnel
-    * Track time to load home page, how many click
-* Get featured on AMO
+  * Track time to load home page, how many click
+* A/B Testing
+  * Email link text
+  * Others?
+* Get feedback from users: "tell us what you think", something easy.
+
 
 ## Firefox uptake
 
-* People work
+* People work. Talk to:
     * Ops folks: Set up meeting. - David
+    * Establish horizontal relationships with ops: shane/mark/gozer
     * FF Product
-    * Any lessons to learn from Account Manager, how to work better with FF?
+    * Need to get clear definitions of ownership roles.
+    * Get security review done
+    * How would i18n work?
+        * The UI can be localized with some JS localization bundles, but it is not clear how that would operate with the FF localization tool, particularly since the UI is served from a server.
 * Likely tech work
-    * l11n story - how the code manages localizations, how the localizers provide the localizations...
     * Store OAuth tokens in localStorage/send in API calls.
     * Appcache
     * Async server stuff. What does this *mean*?
