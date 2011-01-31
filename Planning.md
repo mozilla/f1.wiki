@@ -27,8 +27,9 @@
 * Set up shadow prod server.
   * LinkedIn production key
 * Bug fixes
-  * Sending to groups for all - James
-  * base64 processing/sending in email - James
+  * storage events not always triggering? Beta10 with test profile, on settings page. Hmm, seems intermittent. - James
+  * Send twitter DM, get "This method requires a POST." response from twitter. rdapi.js is using a POST, so a backend issue? - Shane
+  * Test linkedin to my contacts, but did not see it show up? Ask Shane about it...
 * Start generating the the new stats now to compare based on existing data. - Shane/Gozer
   * Emails need specialized URLs
   * Look at referrers
