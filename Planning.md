@@ -19,21 +19,27 @@
 
 ## Immediate Panel UI
 
-* F1 homepage update - Andy
+Wed: user testing, Monday: release
+
 * New video - Andy
 * User testing - Andy
   * Basic sharing
   * New dropdown stuff.
+  * Give instructions to uninstall the plugin.
+* Gozer user testing on shadow production
+* Get the latest code on staging. - James
+* Test latest code on staging - James
+* Test latest xpi on staging. - James
+* Test old extension with latest code, make sure nothing breaks. - James
+  * May need to remove the to: code.
+  * Confirm LinkedIn works.
+* Move the panel UI to a better location for dev. - James
 * Set up shadow prod server.
   * LinkedIn production key
 * Bug fixes
-  * storage events not always triggering? Beta10 with test profile, on settings page. Hmm, seems intermittent. - James
   * Send twitter DM, get "This method requires a POST." response from twitter. rdapi.js is using a POST, so a backend issue? - Shane
-  * Test linkedin to my contacts, but did not see it show up? Ask Shane about it...
-* Start generating the the new stats now to compare based on existing data. - Shane/Gozer
-  * Emails need specialized URLs
-  * Look at referrers
-  * Update /stats page to show the new metrics/use gozer's reporting tool.
+  * Test linkedin to my contacts, but did not see it show up? Ask Shane about it... - James
+  * storage events not always triggering? Beta10 with test profile, on settings page. Hmm, seems intermittent. - James
 
 ## Improving the user experience
 
@@ -43,19 +49,22 @@
   * Email link text
   * Others?
 * Get feedback from users: "tell us what you think", something easy.
-
+* Figure out metrics to collect and start tracking.
+* Restartless addon
+* Appcache - James
+* Deprecate old UI in /share, give an upgrade note.
 
 ## Firefox uptake
 
 * People work. Talk to:
-    * Ops folks: Set up meeting. - David
+    * Services folks: Set up meeting. - David
     * Establish horizontal relationships with ops: shane/mark/gozer
-    * FF Product
-    * Need to get clear definitions of ownership roles.
-    * Get security review done
+    * FF Product - David/Bryan
+    * Need to get clear definitions of ownership roles. - David
+    * Get security review done - Shane/Gozer
     * How would i18n work?
         * The UI can be localized with some JS localization bundles, but it is not clear how that would operate with the FF localization tool, particularly since the UI is served from a server.
-* Likely tech work
+* Likely tech work -- make sure we have answers for:
     * Store OAuth tokens in localStorage/send in API calls.
     * Appcache
     * Async server stuff. What does this *mean*?
