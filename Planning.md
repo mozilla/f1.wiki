@@ -32,6 +32,7 @@ Wed: user testing, Monday: release
 * Move the panel UI to a better location for dev. - James
 * Set up shadow prod server.
   * LinkedIn production key
+* Put longer expiration times on /version resources - Gozer
 * Bug fixes
   * The "server down" message shows up periodically then refreshes with the real thing later.
   * Test linkedin to my contacts, but did not see it show up? Ask Shane about it... - James
