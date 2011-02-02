@@ -30,14 +30,10 @@ Wed: user testing, Monday: release
 * Get the latest code on staging. - James
 * Test latest code on staging - James
 * Test latest xpi on staging. - James
-* Test old extension with latest code, make sure nothing breaks. - James
-  * May need to remove the to: code.
-  * Confirm LinkedIn works.
 * Move the panel UI to a better location for dev. - James
 * Set up shadow prod server.
   * LinkedIn production key
 * Bug fixes
-  * Send twitter DM, get "This method requires a POST." response from twitter. rdapi.js is using a POST, so a backend issue? - Shane
   * Test linkedin to my contacts, but did not see it show up? Ask Shane about it... - James
   * storage events not always triggering? Beta10 with test profile, on settings page. Hmm, seems intermittent. - James
 
