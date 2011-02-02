@@ -38,6 +38,17 @@ Wed: user testing, Monday: release
   * Test linkedin to my contacts, but did not see it show up? Ask Shane about it... - James
   * storage events not always triggering? Beta10 with test profile, on settings page. Hmm, seems intermittent. - James
 
+## Shadow Prod
+
+* make release
+* bump version number
+* run make file
+* check in versioned dir
+* finish git flow release
+* Push to shadow, and test.
+* Log into admin box, push production
+* Staging runs make web and make xpi, prod does not.
+
 ## Improving the user experience
 
 * Track user funnel
