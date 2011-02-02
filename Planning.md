@@ -26,14 +26,14 @@ Wed: user testing, Monday: release
   * Basic sharing
   * New dropdown stuff.
   * Give instructions to uninstall the plugin.
+* Need to reset pref file for xpi to point to prod after user testing is done and before release.
 * Gozer user testing on shadow production
-* Get the latest code on staging. - James
 * Test latest code on staging - James
-* Test latest xpi on staging. - James
 * Move the panel UI to a better location for dev. - James
 * Set up shadow prod server.
   * LinkedIn production key
 * Bug fixes
+  * The "server down" message shows up periodically then refreshes with the real thing later.
   * Test linkedin to my contacts, but did not see it show up? Ask Shane about it... - James
   * storage events not always triggering? Beta10 with test profile, on settings page. Hmm, seems intermittent. - James
 
