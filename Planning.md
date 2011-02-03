@@ -30,6 +30,7 @@ Wed: user testing, Monday: release
 * Put longer expiration times on /version resources - Gozer
 * Bug fixes
   * Makefile needs to update current symlink in web.
+  * Panel with 4 accounts configured, last accordion is not fully visible.
   * The "server down" message shows up periodically then refreshes with the real thing later.
   * Test linkedin to my contacts, but did not see it show up? Ask Shane about it... - James
   * storage events not always triggering? Beta10 with test profile, on settings page. Hmm, seems intermittent. - James
