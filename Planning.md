@@ -48,10 +48,7 @@ Wed: user testing, Monday: release
   * Makefile needs to update current symlink in web.
   * Share button on focus needs highlight. - James
   * Panel with 4 accounts configured, last accordion is not fully visible. - James
-  * The "server down" message shows up periodically then refreshes with the real thing later. - James
   * Test linkedin to my contacts, but did not see it show up? Ask Shane about it... - James
-  * storage events not always triggering? Beta10 with test profile, on settings page. Hmm, seems intermittent. - James
-  * Related to above: sometimes on dev, panel shows, but the account data is expired. Closing and reopening shows old data.
 
 ## Shadow Prod
 
