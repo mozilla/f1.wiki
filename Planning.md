@@ -21,20 +21,10 @@
 
 Wed: user testing, Monday: release
 
-* User testing - Andy
-  * Basic sharing
-  * New dropdown stuff.
-  * Give instructions to uninstall the plugin.
 * Set up shadow prod server.
   * LinkedIn production key
 * Put longer expiration times on /version resources - Gozer
 * Bug fixes
-  * F1 button on Windows 3.6 does not look like a button? - Andy
-  * Inform user testers that the test will restart FF so either install the addon before starting the recording or use another browser for the recording - Andy
-  * Tell the users to uninstall the addon when done - Andy
-  * Do another user test with the people in the video (or at least Tom) to try the old extension, give comparative differences - Andy
-  * Glow the F1 button on first install, then turn off the glowing after first click. - Andy icon, James behavior
-  * Tell users the user testing controls will be blocking the F1 button so move it down? Does this go away if button is on the left of the URL bar? Probably still useful to tell the user. - Andy
   * No black border around panel in Windows but odd whitespace. FF 3.6 styling issues? - Shane/James
   * Settings page did not work first time for one user. Seems like OAuth jump worked, but the account association in F1 backend did not happen? May not be able to fix this, may help to look at staging logs. - Shane
   * Windows 7, FF 3.6: first install, then show the F1 home page. The F1 button is disabled. If go to another tab and come back, then enabled. Likely a problem with the first run logic and the button enable/disable logic. - James/Shane
