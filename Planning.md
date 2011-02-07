@@ -30,10 +30,7 @@ Wed: user testing, Monday: release
   * Windows 7, FF 3.6: first install, then show the F1 home page. The F1 button is disabled. If go to another tab and come back, then enabled. Likely a problem with the first run logic and the button enable/disable logic. - James/Shane
   * Put F1 button to the left of the URL bar. - James/Shane
   * Windows 7, FF 3.6.13: cannot type in text boxes? If focus out of FF then back it works? - James
-  * One tester focused in to: area for Gmail, and got an autocomplete for "to" and could not type - James
   * Show the autocomplete dropdown on text area focus to indicate there is autocomplete available? - James
-  * Makefile needs to update current symlink in web.
-  * Share button on focus needs highlight. - James
   * Panel with 4 accounts configured, last accordion is not fully visible. - James
   * Test linkedin to my contacts, but did not see it show up? Ask Shane about it... - James
 
