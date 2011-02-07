@@ -26,11 +26,9 @@ Wed: user testing, Monday: release
 * Put longer expiration times on /version resources - Gozer
 * Bug fixes
   * No black border around panel in Windows but odd whitespace. FF 3.6 styling issues? - Shane/James
-  * Settings page did not work first time for one user. Seems like OAuth jump worked, but the account association in F1 backend did not happen? May not be able to fix this, may help to look at staging logs. - Shane
   * Windows 7, FF 3.6.13: cannot type in text boxes? If focus out of FF then back it works? - Shane
   * Windows 7, FF 3.6: first install, then show the F1 home page. The F1 button is disabled. If go to another tab and come back, then enabled. Likely a problem with the first run logic and the button enable/disable logic. - James/Shane
   * Show the autocomplete dropdown on text area focus to indicate there is autocomplete available? - James
-  * Test linkedin to my contacts, but did not see it show up? Ask Shane about it... - James
 
 ## Shadow Prod
 
@@ -56,6 +54,8 @@ Wed: user testing, Monday: release
 * Appcache - James
 * Deprecate old UI in /share, give an upgrade note.
 * User testing requested MySpace, Hotmail and AOL as services.
+* Make sure Settings page can show oauth errors to the user, or a user-facing message. Is there a specific metric ping we can do to notice the problem/collect the stats on the server side?
+
 
 ## Firefox uptake
 
