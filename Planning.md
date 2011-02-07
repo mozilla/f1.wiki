@@ -26,7 +26,6 @@ Wed: user testing, Monday: release
 * Put longer expiration times on /version resources - Gozer
 * Bug fixes
   * Move to vertical sidebar-type of UI for 3.6 users. - Shane
-  * Share, panel closes. Switch tabs come back to tab, and the share panel shows up - James
   * Orange down page still shows up when it does not need to? - James
   * Change video used on prod back to the old one - Andy
   * User testing video where there were send errors with Gmail. Was it account unverified message, Google Apps for domains issue? Check production server logs - Shane
