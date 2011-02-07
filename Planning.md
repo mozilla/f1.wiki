@@ -25,9 +25,11 @@ Wed: user testing, Monday: release
   * LinkedIn production key
 * Put longer expiration times on /version resources - Gozer
 * Bug fixes
-  * No black border around panel in Windows but odd whitespace. FF 3.6 styling issues? - Shane/James
-  * Windows 7, FF 3.6.13: cannot type in text boxes? If focus out of FF then back it works? - Shane
-  * Windows 7, FF 3.6: first install, then show the F1 home page. The F1 button is disabled. If go to another tab and come back, then enabled. Likely a problem with the first run logic and the button enable/disable logic. - James/Shane
+  * Move to vertical sidebar-type of UI for 3.6 users. - Shane
+  * Share, panel closes. Switch tabs come back to tab, and the share panel shows up - James
+  * Orange down page still shows up when it does not need to? - James
+  * Change video used on prod back to the old one - Andy
+  * User testing video where there were send errors with Gmail. Was it account unverified message, Google Apps for domains issue? Check production server logs - Shane
   * Show the autocomplete dropdown on text area focus to indicate there is autocomplete available? - James
 
 ## Shadow Prod
