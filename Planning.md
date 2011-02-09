@@ -26,6 +26,9 @@ Wed: user testing, Monday: release
 * Put longer expiration times on /version resources - Gozer
 * Bug fixes
   * Move to vertical sidebar-type of UI for 3.6 users. - Shane
+  * Update UI in place - James
+  * Add logging: detect reauth - Mark
+  * Make pass at how present the metrics - Andy/Bryan
   * User testing video where there were send errors with Gmail. Was it account unverified message, Google Apps for domains issue? Check production server logs - Shane
 
 ## Shadow Prod
@@ -41,6 +44,8 @@ Wed: user testing, Monday: release
 
 ## Improving the user experience
 
+* writes an api for logging. - Mark
+* How to count users - Mark/Shane
 * Track user funnel
   * Track time to load home page, how many click
 * A/B Testing
