@@ -19,17 +19,21 @@
 
 ## Immediate Panel UI
 
-Wed: user testing, Monday: release
+Release target: Tuesday Feb 15.
 
+* Find out when the community newsletter comes out - Bryan
+* Update F1 homepage with FF4beta+ wording and an 3.6 explanation - Andy
+* Clean up the extension code for a doorhanger-only release and backport some fixes from the sidebar branch - Shane
+* Update extension to be a 0.8 series, and update browser version support appropriately - Shane
+* Usability testing - Andy
+* Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
+* Check ops schedule for next week - Gozer
 * Set up shadow prod server.
   * LinkedIn production key
 * Put longer expiration times on /version resources - Gozer
 * Bug fixes
-  * Move to vertical sidebar-type of UI for 3.6 users. - Shane
-  * Update UI in place - James
   * Add logging: detect reauth - Mark
   * Make pass at how present the metrics - Andy/Bryan
-  * User testing video where there were send errors with Gmail. Was it account unverified message, Google Apps for domains issue? Check production server logs - Shane
 
 ## Shadow Prod
 
