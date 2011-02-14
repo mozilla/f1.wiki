@@ -21,10 +21,7 @@
 
 Release target: Tuesday Feb 15.
 
-* Find out when the community newsletter comes out - Bryan
 * Update F1 homepage with FF4beta+ wording and an 3.6 explanation - Andy
-* Clean up the extension code for a doorhanger-only release and backport some fixes from the sidebar branch - Shane
-* Update extension to be a 0.8 series, and update browser version support appropriately - Shane
 * Usability testing - Andy
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
 * Check ops schedule for next week - Gozer
