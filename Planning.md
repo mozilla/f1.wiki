@@ -53,6 +53,7 @@ Release target: Tuesday Feb 15.
 * Restartless addon
 * Appcache - James
   * Need to move away from versioned directories, just stamp appcache.manifest with version, since old versioned appcache.manifest would never change. Or at least only do that for URLs used in panel UI.
+  * set expiration on non-versioned files to be fairly low, so that appcache CACHE fetches get the latest version? Hmm, just need to put version number for resources in the appcache file directly.
 * Deprecate old UI in /share, give an upgrade note.
 * User testing requested MySpace, Hotmail and AOL as services.
 * Make sure Settings page can show oauth errors to the user, or a user-facing message. Is there a specific metric ping we can do to notice the problem/collect the stats on the server side?
