@@ -21,15 +21,11 @@
 
 Release target: Tuesday Feb 15.
 
-* Update F1 homepage with FF4beta+ wording and an 3.6 explanation - Andy
-* Usability testing - Andy
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
-* Check ops schedule for next week - Gozer
 * Set up shadow prod server.
   * LinkedIn production key
 * Put longer expiration times on /version resources - Gozer
 * Bug fixes
-  * Add logging: detect reauth - Mark
   * Make pass at how present the metrics - Andy/Bryan
 
 ## Shadow Prod
@@ -56,6 +52,7 @@ Release target: Tuesday Feb 15.
 * Figure out metrics to collect and start tracking.
 * Restartless addon
 * Appcache - James
+  * Need to move away from versioned directories, just stamp appcache.manifest with version, since old versioned appcache.manifest would never change. Or at least only do that for URLs used in panel UI.
 * Deprecate old UI in /share, give an upgrade note.
 * User testing requested MySpace, Hotmail and AOL as services.
 * Make sure Settings page can show oauth errors to the user, or a user-facing message. Is there a specific metric ping we can do to notice the problem/collect the stats on the server side?
