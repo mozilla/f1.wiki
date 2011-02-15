@@ -69,6 +69,7 @@ Release target: Tuesday Feb 15.
     * Get security review done - Shane/Gozer
     * How would i18n work?
         * The UI can be localized with some JS localization bundles, but it is not clear how that would operate with the FF localization tool, particularly since the UI is served from a server.
+* What to do with link shortening? Need a bitly contract, run our own?
 * Likely tech work -- make sure we have answers for:
     * Store OAuth tokens in localStorage/send in API calls.
     * Appcache
