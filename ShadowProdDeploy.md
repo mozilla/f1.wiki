@@ -33,7 +33,7 @@ Be sure to push the new tag:
 Now **test on shadow prod**
 
 * In /etc/hosts point f1.mozillamessaging.com to shadow prod.
-* Test.
+* Test. **Test the 3.6 extension and UI too.**
 * **COMMENT OUT** the /etc/hosts change when done testing.
 
 If it all looks good:
