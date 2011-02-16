@@ -35,6 +35,7 @@ Release target: Tuesday Feb 15.
   Standard metrics header FE sends to the API calls?
 * Pull out the db. - Mark
 * Move API to an oauth proxy - Shane
+* Confirm localStorage cleanup of oauth tokens when accounts are removed manually - James
 * Remove any unused service points, like the link API - Mark/Shane
 * Make sure twitter counter works? - James
 * Implement appcache - James
@@ -43,6 +44,7 @@ Release target: Tuesday Feb 15.
   * How to collect and summarize the result?
 * Start a list of potential blocker issues for uplift, and possible mitigations - James
   * localStorage not enabled, did not work. See if memory storage branch will work now.
+  * Confirm clearing cookies in FF clears localStorage.
 * How to add more services? Jay: extensibility of the service: long timeline, app model, short term,
   all that matters is some mechanism, but can be rough.
   f1 server: generic api, server proxy over to it.
