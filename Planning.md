@@ -47,6 +47,7 @@ Release target: Tuesday Feb 15.
   all that matters is some mechanism, but can be rough.
   f1 server: generic api, server proxy over to it.
 * Bug fixes/cleanup
+  * get rid of AutoCompleteWidget, or maybe switch to html5 autocomplete? - James
   * autocomplete on gmail: number and names combined? Is it upgrade from previous extension, did the format change? If clear localStorage data and then reload, it corrects itself. The localStorage data seems fine.
   * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
