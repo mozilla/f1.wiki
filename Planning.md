@@ -27,11 +27,36 @@ Release target: Tuesday Feb 15.
 * Put longer expiration times on /version resources - Gozer
 * Bug fixes
   * Make pass at how present the metrics - Andy/Bryan
+* Deliver some preliminary metrics from first week of use - Gozer
+
+## The Need for Speed release
+
+* A way to track unique id but still protect privacy - Mark
+  Standard metrics header FE sends to the API calls?
+* Pull out the db. - Mark
+* Move API to an oauth proxy - Shane
+* Remove any unused service points, like the link API - Mark/Shane
+* Make sure twitter counter works? - James
+* Implement appcache - James
+* Start A/B testing, perhaps email text link?
+  * How to track the A and B?
+  * How to collect and summarize the result?
+* Start a list of potential blocker issues for uplift, and possible mitigations - James
+  * localStorage not enabled, did not work. See if memory storage branch will work now.
+* How to add more services? Jay: extensibility of the service: long timeline, app model, short term,
+  all that matters is some mechanism, but can be rough.
+  f1 server: generic api, server proxy over to it.
+* Bug fixes/cleanup
+  * autocomplete on gmail: number and names combined? Is it upgrade from previous extension, did the format change? If clear localStorage data and then reload, it corrects itself. The localStorage data seems fine.
+  * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
+  * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
+  * Twitter needs to do @name completion?
+  * Better feedback mechanism? use log api?
+  * Focus in text area after doorhanger opens
+  * Do not show autocomplete for subject.
 
 ## Improving the user experience
 
-* writes an api for logging. - Mark
-* How to count users - Mark/Shane
 * Track user funnel
   * Track time to load home page, how many click
 * A/B Testing
