@@ -30,6 +30,12 @@ Be sure to push the new tag:
 
 * git push --tags
 
+Now **test on shadow prod**
+
+* In /etc/hosts point f1.mozillamessaging.com to shadow prod.
+* Test.
+* **COMMENT OUT** the /etc/hosts change when done testing.
+
 If it all looks good:
 
 * Log into admin box, push production
