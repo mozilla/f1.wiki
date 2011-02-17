@@ -8,6 +8,8 @@
 
 ## Deploying to Shadow Prod
 
+* git checkout develop
+* git pull origin develop
 * git flow release start 0.0.0
 * bump version number in Makefile
 * make web
