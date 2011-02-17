@@ -1,3 +1,11 @@
+## Deploying to Staging
+
+* git checkout stage
+* git pull staging master
+* git pull origin develop
+* git push staging stage:master
+* git checkout develop
+
 ## Deploying to Shadow Prod
 
 * git flow release start 0.0.0
