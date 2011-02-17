@@ -17,28 +17,22 @@
 * number of session resets? Only if we do not switch local storage of OAuth. At least look at changing the 30 day limit.
 * number links shared by F1 as total of links shared on service per day, week, month? Need to read tweets for this one.
 
-## Immediate Panel UI
-
-Release target: Tuesday Feb 15.
-
-* Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
-* Set up shadow prod server.
-  * LinkedIn production key
-* Put longer expiration times on /version resources - Gozer
-* Bug fixes
-  * Make pass at how present the metrics - Andy/Bryan
-* Deliver some preliminary metrics from first week of use - Gozer
-
 ## The Need for Speed release
 
+* Deliver some preliminary metrics from first week of use - Gozer
+* Put longer expiration times on /version resources - Gozer
+* Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
 * A way to track unique id but still protect privacy - Mark
-  Standard metrics header FE sends to the API calls?
+  * Standard metrics header FE sends to the API calls?
 * Pull out the db. - Mark
 * Move API to an oauth proxy - Shane
 * Confirm localStorage cleanup of oauth tokens when accounts are removed manually - James
 * Remove any unused service points, like the link API - Mark/Shane
 * Make sure twitter counter works? - James
 * Implement appcache - James
+* Make pass at how present the metrics - Andy/Bryan
+* Better feedback mechanism? Single text field UI? - Andy
+  * use log api?
 * Start A/B testing, perhaps email text link?
   * How to track the A and B?
   * How to collect and summarize the result?
@@ -49,6 +43,7 @@ Release target: Tuesday Feb 15.
   all that matters is some mechanism, but can be rough.
   f1 server: generic api, server proxy over to it.
 * Bug fixes/cleanup
+  * select boxes do not expand inside panel on linux: https://github.com/mozilla/f1/issues/#issue/53
   * Get autocomplete working for google apps for domains.
   * Layout bug on FF4 linux on settings page, the x next to remove line breaks - James
   * get rid of AutoCompleteWidget, or maybe switch to html5 autocomplete? - James
@@ -56,7 +51,6 @@ Release target: Tuesday Feb 15.
   * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
   * Twitter needs to do @name completion?
-  * Better feedback mechanism? use log api?
   * Focus in text area after doorhanger opens
   * Do not show autocomplete for subject.
 
