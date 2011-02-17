@@ -13,8 +13,8 @@
 * git flow release start 0.0.0
 * bump version number in Makefile
 * make web
-* git add the versioned web dir
-* git commit -a -m the changed setup.py, Makefile.
+* git add web/0.0.0
+* git commit -a -m "versioned resources for release" (to get changes in setup.py, Makefile and web/0.0.0)
 * git tag -am "Release 0.0.0" 0.0.0
 * git flow release finish '0.0.0'
 * git checkout develop
