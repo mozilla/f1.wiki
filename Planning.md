@@ -49,6 +49,7 @@ Release target: Tuesday Feb 15.
   all that matters is some mechanism, but can be rough.
   f1 server: generic api, server proxy over to it.
 * Bug fixes/cleanup
+  * Get autocomplete working for google apps for domains.
   * Layout bug on FF4 linux on settings page, the x next to remove line breaks - James
   * get rid of AutoCompleteWidget, or maybe switch to html5 autocomplete? - James
   * autocomplete on gmail: number and names combined? Is it upgrade from previous extension, did the format change? If clear localStorage data and then reload, it corrects itself. The localStorage data seems fine.
