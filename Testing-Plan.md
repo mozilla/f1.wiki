@@ -6,7 +6,7 @@ This document outlines the various kinds of testing we want to focus on in a fir
 
 Before we do a release, especially one with significant code changes, we need to do a full end-to-end test run, including testing of the new server with users of the new add-on, old add-on, etc.
 
-(James to include pointer to current test plan)
+The current test plan is at [[Manual-Test-Plan]] but it needs much filling out. (James to do this).
 
 # Heartbeat for external services
 
