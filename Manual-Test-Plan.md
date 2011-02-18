@@ -1,4 +1,4 @@
-Here are the steps for testing [[Mozilla F1|https://github.com/mozilla/f1]]
+Here are the steps for manual testing of [[Mozilla F1|https://github.com/mozilla/f1]]
 
 # Staging
 
