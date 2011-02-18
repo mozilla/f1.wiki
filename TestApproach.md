@@ -36,7 +36,7 @@ We should be able run the web page tests against a real F1 server as well, to de
 
 # Chrome testing
 
-Some of the functionality of F1 is in chrome code (currently in the add-on).  We should unit-test those features, likely using the [[Mochitest]](https://developer.mozilla.org/en/Mochitest) framework.  
+Some of the functionality of F1 is in chrome code (currently in the add-on).  We should unit-test those features, likely using the [Mochitest](https://developer.mozilla.org/en/Mochitest) framework.  
 
 An example Mochitest would be: "ensure that F1 keyboard shortcut brings up the F1 dialog, even if F1 button is moved off toolbar".
 
