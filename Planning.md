@@ -21,14 +21,21 @@
 
 * Deliver some preliminary metrics from first week of use - Gozer
 * Put longer expiration times on /version resources - Gozer
-* Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
-* A way to track unique id but still protect privacy - Mark
-  * Standard metrics header FE sends to the API calls?
 * Pull out the db. - Mark
 * Move API to an oauth proxy - Shane
+* Migration API to move account/get info to localStorage
 * Confirm localStorage cleanup of oauth tokens when accounts are removed manually - James
 * Remove any unused service points, like the link API - Mark/Shane
 * Make sure twitter counter works? - James
+* select boxes do not expand inside panel on linux: https://github.com/mozilla/f1/issues/#issue/53
+* Layout bug on FF4 linux on settings page, the x next to remove line breaks - James
+* Write up manual test plan - James
+
+## Next release
+
+* Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
+* A way to track unique id but still protect privacy - Mark
+  * Standard metrics header FE sends to the API calls?
 * Implement appcache - James
 * Make pass at how present the metrics - Andy/Bryan
 * Better feedback mechanism? Single text field UI? - Andy
@@ -36,16 +43,11 @@
 * Start A/B testing, perhaps email text link?
   * How to track the A and B?
   * How to collect and summarize the result?
-* Start a list of potential blocker issues for uplift, and possible mitigations - James
-  * localStorage not enabled, did not work. See if memory storage branch will work now.
-  * Confirm clearing cookies in FF clears localStorage.
-* How to add more services? Jay: extensibility of the service: long timeline, app model, short term,
+* How to add more services? Extensibility of the service: long timeline, app model, short term,
   all that matters is some mechanism, but can be rough.
-  f1 server: generic api, server proxy over to it.
+  f1 server: generic api, server proxy over to it?
 * Bug fixes/cleanup
-  * select boxes do not expand inside panel on linux: https://github.com/mozilla/f1/issues/#issue/53
   * Get autocomplete working for google apps for domains.
-  * Layout bug on FF4 linux on settings page, the x next to remove line breaks - James
   * get rid of AutoCompleteWidget, or maybe switch to html5 autocomplete? - James
   * autocomplete on gmail: number and names combined? Is it upgrade from previous extension, did the format change? If clear localStorage data and then reload, it corrects itself. The localStorage data seems fine.
   * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
