@@ -29,7 +29,7 @@
 ## Next release
 
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
-* Add in OExchange support.
+* Add in OExchange support. Andy/James UI, Shane BE, discovery?
 * Other extensibility?
   * generic oauth
   * tumblr?
@@ -45,11 +45,11 @@
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
   * Twitter needs to do @name completion?
 * Posting to a friends wall on Facebook (needs AC work)
-* Making restartless add-on, depends on AC work.
-* Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
 * A way to track unique id but still protect privacy - Mark
   * Standard metrics header FE sends to the API calls?
+* Making restartless add-on, depends on AC work.
 * Implement appcache - James
+* Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
 * Make pass at how present the metrics - Andy/Bryan
 * Better feedback mechanism? Single text field UI? - Andy
   * use log api?
