@@ -26,6 +26,7 @@
 
 ## Next release
 
+* Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
 * A way to track unique id but still protect privacy - Mark
   * Standard metrics header FE sends to the API calls?
