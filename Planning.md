@@ -61,7 +61,7 @@
   * Focus in text area after doorhanger opens
 * Allow multiple accounts per service?
 * Sharing same message across services?
-
+* Make it seem faster by closing the panel on send, communicate errors via notification bar?
 
 ## Improving the user experience
 
