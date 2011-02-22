@@ -19,17 +19,10 @@
 
 ## The Need for Speed release
 
-* select boxes do not expand inside panel on linux: https://github.com/mozilla/f1/issues/#issue/53 - James
-* Transfer API to move account/get info to localStorage - Shane
-* Remove any unused service points, like the link API - Mark/Shane
-* Refresh button? - Shane to ask Andy
+* Write up manual test plan - James
+* Write up bugzilla bug for linux selectbox issue: https://github.com/mozilla/f1/issues/#issue/53 - James
 * Deliver some preliminary metrics from first week of use - Gozer
 * Put longer expiration times on /version resources - Gozer
-* Confirm localStorage cleanup of oauth tokens when accounts are removed manually - James
-* Make sure twitter counter works? - James
-* Layout bug on FF4 linux on settings page, the x next to remove line breaks - James
-* Write up manual test plan - James
-* Make j.mp default domain, .ly concerns?
 
 ## Next release
 
