@@ -22,11 +22,30 @@
 * Write up manual test plan - James
 * Write up bugzilla bug for linux selectbox issue: https://github.com/mozilla/f1/issues/#issue/53 - James
 * Deliver some preliminary metrics from first week of use - Gozer
+  * Number of accounts?
+  * Number of shares per day?
 * Put longer expiration times on /version resources - Gozer
 
 ## Next release
 
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
+* How to add more services? Extensibility of the service
+  * generic oauth
+  * tumblr?
+  * Google Reader?
+  * oexchange?
+* Autocomplete reworking
+  * Multiple ac lists per service
+  * Move to content DOM AC, instead of XUL
+  * Do not show autocomplete for subject.
+  * Get autocomplete working for google apps for domains.
+  * get rid of AutoCompleteWidget, or maybe switch to html5 autocomplete? - James
+  * autocomplete on gmail: number and names combined? Is it upgrade from previous extension, did the format change? If clear localStorage data and then reload, it corrects itself. The localStorage data seems fine.
+  * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
+  * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
+  * Twitter needs to do @name completion?
+* Posting to a friends wall on Facebook (needs AC work)
+* Making restartless add-on, depends on AC work.
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
 * A way to track unique id but still protect privacy - Mark
   * Standard metrics header FE sends to the API calls?
@@ -37,19 +56,12 @@
 * Start A/B testing, perhaps email text link?
   * How to track the A and B?
   * How to collect and summarize the result?
-* How to add more services? Extensibility of the service: long timeline, app model, short term,
-  all that matters is some mechanism, but can be rough.
-  f1 server: generic api, server proxy over to it?
 * Bug fixes/cleanup
   * F1 shortcut requires the button to be in the window DOM: https://github.com/mozilla/f1/issues/54
-  * Get autocomplete working for google apps for domains.
-  * get rid of AutoCompleteWidget, or maybe switch to html5 autocomplete? - James
-  * autocomplete on gmail: number and names combined? Is it upgrade from previous extension, did the format change? If clear localStorage data and then reload, it corrects itself. The localStorage data seems fine.
-  * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
-  * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
-  * Twitter needs to do @name completion?
   * Focus in text area after doorhanger opens
-  * Do not show autocomplete for subject.
+* Allow multiple accounts per service?
+* Sharing same message across services?
+
 
 ## Improving the user experience
 
