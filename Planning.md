@@ -29,7 +29,7 @@
 ## Next release
 
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
-  * Replay server - Mark
+  * Mock replay server - Mark
 * A way to track unique id but still protect privacy - Mark
   * Standard metrics header FE sends to the API calls?
 * Add in OExchange support. Andy/James UI, Shane BE, discovery?
