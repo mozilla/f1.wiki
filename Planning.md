@@ -29,6 +29,7 @@
 * Make sure twitter counter works? - James
 * Layout bug on FF4 linux on settings page, the x next to remove line breaks - James
 * Write up manual test plan - James
+* Make j.mp default domain, .ly concerns?
 
 ## Next release
 
