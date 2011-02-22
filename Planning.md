@@ -29,11 +29,11 @@
 ## Next release
 
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
-* How to add more services? Extensibility of the service
+* Add in OExchange support.
+* Other extensibility?
   * generic oauth
   * tumblr?
   * Google Reader?
-  * oexchange?
 * Autocomplete reworking
   * Multiple ac lists per service
   * Move to content DOM AC, instead of XUL
