@@ -29,6 +29,9 @@
 ## Next release
 
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
+  * Replay server - Mark
+* A way to track unique id but still protect privacy - Mark
+  * Standard metrics header FE sends to the API calls?
 * Add in OExchange support. Andy/James UI, Shane BE, discovery?
 * Other extensibility?
   * generic oauth
@@ -45,8 +48,6 @@
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
   * Twitter needs to do @name completion?
 * Posting to a friends wall on Facebook (needs AC work)
-* A way to track unique id but still protect privacy - Mark
-  * Standard metrics header FE sends to the API calls?
 * Making restartless add-on, depends on AC work.
 * Implement appcache - James
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
