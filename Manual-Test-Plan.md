@@ -25,7 +25,7 @@ The Staging server can be tested by XXXXXXXXXXX
 
 Shadow Prod can only be tested by putting an entry in your hosts file:
 
-    f1.mozillamessaging.com 1.1.1.1
+    63.245.221.211    f1.mozillamessaging.com
 
 That IP address may change over time. You can always check what f1-shadow.mozillamessaging.com resolves to for the up-to-date IP address.
 
