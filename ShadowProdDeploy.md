@@ -42,4 +42,9 @@ If it all looks good:
 
 * Log into admin box, push production
 
-Staging runs make web and make xpi, production does not. Now update the xpi in AMO.
+If pushing a new version of the add-on:
+
+* make xpi (run on your local box)
+* Update the xpi in AMO.
+* Bump the version number in install.rdf after xpi is live on AMO.
+* Commit the version change in install.rdf to the develop branch.
