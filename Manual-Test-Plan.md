@@ -43,7 +43,7 @@ The Staging box will always build the add-on using the same code as deployed to 
 The 0.7.3 version of the add-on works in Firefox 3.6 and we are still supporting the web UI for that version until Firefox 4 is released.
 
 * Start a new profile in a Firefox 3.6 browser.
-* Get the 0.7.3 version of the add-on
+* [Get the 0.7.3 version of the add-on](https://addons.mozilla.org/en-US/firefox/addon/f1-by-mozilla-labs/versions/)
 * Configure accounts, do some sharing.
 
 # Test Firefox 4
