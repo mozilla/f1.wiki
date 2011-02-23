@@ -48,8 +48,12 @@
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
   * Twitter needs to do @name completion?
 * Posting to a friends wall on Facebook (needs AC work)
+* Allow multiple accounts per service
+
+## Task bucket
+
 * Making restartless add-on, depends on AC work.
-* Implement appcache - James
+* Implement preload, but delay until after xul startup - James
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
 * Make pass at how present the metrics - Andy/Bryan
 * Better feedback mechanism? Single text field UI? - Andy
@@ -60,7 +64,6 @@
 * Bug fixes/cleanup
   * F1 shortcut requires the button to be in the window DOM: https://github.com/mozilla/f1/issues/54
   * Focus in text area after doorhanger opens
-* Allow multiple accounts per service?
 * Sharing same message across services?
 * Make it seem faster by closing the panel on send, communicate errors via notification bar?
 
