@@ -1,4 +1,3 @@
-
 Simple Human Accessible Resource Exchange (SHARE)
 -------------------------------------------------
 
@@ -130,8 +129,7 @@ be complimentary with the W3C Device API.
 This API is experimental and provided to gather feedback from website authors
 around potential social api's built into the web browser.
 
-Goals
-^^^^^^
+### Goals
 
 * provide a single, simple api to content providers that want to implement
   customized share functionality within their website.
@@ -149,8 +147,7 @@ Goals
   unfortunately no way to enforce this through a specification. Be Good, respect
   the user.)
 
-Non-Goals
-^^^^^^^^^^^
+### Non-Goals
 
 This API does not define:
 
@@ -175,8 +172,7 @@ parameters given to the share api will be auto-filled into the UI. If no
 parameters are provided, the User Agent will auto-fill it's options as
 appropriate for the page or selected content.
 
-CORE Attributes
-^^^^^^^^^^^^^^^^
+### CORE Attributes
 
 **data**
 
@@ -288,15 +284,13 @@ Authentication and Authorization
 * should we require oauth, should we allow http basic auth?
 * example of oauth discovery for service providers
 
-Delegated Authorization
-^^^^^^^^^^^^^^^^^^^^^^^
+### Delegated Authorization
 
 Service endpoints that wish to use delegated authorization MUST support
 OAuth Core 1.0 and OAuth Discovery.  Service endpoints MAY support additional
 protocols for authorization.
 
-Direct Authorization
-^^^^^^^^^^^^^^^^^^^^^^^
+### Direct Authorization
 
 Service endpoints whishing to provide direct authorization MUST support
 HTTP Basic Authentication over HTTPS. Service endpoints MAY support additional
@@ -322,8 +316,7 @@ Request
 
 Endpoint Example URL: http://example.com/share
 
-CORE Properties
-^^^^^^^^^^^^^^^^^
+### CORE Properties
 
 Refer to the User Agent API CORE Properties, core properties for both the
 user agent and the share endpoints are the same. The only additional CORE
@@ -337,8 +330,7 @@ property that service endpoints MUST support is 'to':
 * how do we handle "to" for different providers? Some may take usernames, others
 group names or email addresses.
 
-Optional Properties
-^^^^^^^^^^^^^^^^^^^
+### Optional Properties
 
 An endpoint may support any additional parameters, however the endpoint MUST NOT
 REQUIRE any properties beyond the CORE properties. See [optional properties] in
@@ -419,8 +411,7 @@ consistent over time. Clients may refer to this XRD directly as the definitive
 source for Target metadata. In addition, Host Discovery can be used to look up
 the location of the Target's XRD document.
 
-Example Provider XRD
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### Example Provider XRD
 
 An example of a target XRD file:
 
@@ -465,8 +456,7 @@ An example of a target XRD file:
 </XRD>
 ```
 
-Provider specific options
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### Provider specific options
 
 There are two types of provider specific options, meta data, defined with the
 http://mozillalabs.com/xrd/share/0.1/prop/option/meta uri, and user data defined
@@ -482,8 +472,7 @@ need to be specified in the XRD file.
 
 See the optional properties under CORE Attributes for further information.
 
-Internationalization of the Target XRD
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### Internationalization of the Target XRD
 
 The Target XRD contains strings intended for display to users. In some cases the
 target may wish to express these strings, such as the action prompt, in various
@@ -515,24 +504,21 @@ looks up the .well-known/host-meta resource, parses for referenced XRDs for each
 target, then loads those XRD documents to determine the details of each target,
 including their share endpoints.
 
-The /.well-known/host-meta Document
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### The /.well-known/host-meta Document
 
 The /.well-known/host-meta resource is an XRD document that describes services
 available on the host (as defined here), and is available via simple HTTP
 request. If the host does not already contain such a resource for other
 purposes, this is an opportunity to create one.
 
-The resident-target Relation
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### The resident-target Relation
 
 Within host-meta, SHARE targets are identified withLink elements of the
 http://mozillalabs.com/xrd/share/0.1/resident-target relation type. The href
 attribute of the relation must be the location of the target-specific XRD
 descriptor.
 
-Example host-meta XRD
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### Example host-meta XRD
 
 An example of the relevant Link element required within a host-meta resource to
 identify the location of a target's XRD descriptor:
@@ -562,8 +548,7 @@ A complete host-meta resource, therefore, might look like the following:
 </XRD>
 ```
 
-Detailed Target Discovery Flow
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### Detailed Target Discovery Flow
 
 The exact flow of a client attempting to discover SHARE compatibility of a
 given host must be:
@@ -591,8 +576,7 @@ related target. The presence of this tag indicates to the user agent that there
 is a Target related to this content, and where to locate the XRD document that
 describes that Target in detail.
 
-Link Elements and the related-target Relation Type
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### Link Elements and the related-target Relation Type
 
 Link elements of relation type http://mozillalabs.com/xrd/share/0.1/related-target
 point, via their href attribute, to the XRD document of the Target that is
@@ -651,8 +635,7 @@ This specification approaches this problem in two parts:
   personal XRD. The personal XRD can be obtained via WebFinger and
   potentially other means. 
 
-Personal XRDs and the user-target Relation Type
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### Personal XRDs and the user-target Relation Type
 
 To indicate a preference for certain SHARE Targets, a user's personal XRD
 should include a Link element of the
@@ -669,8 +652,7 @@ For example, an individual XRD may contain the following Link element:
 </Link>
 ```
 
-Example Personal Discovery Flow: WebFinger
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### Example Personal Discovery Flow: WebFinger
 
 As an example, WebFinger can be used to locate a personal XRD, which expresses
 the users preferred SHARE services. The exact flow in this case is as
