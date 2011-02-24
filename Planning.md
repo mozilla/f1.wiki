@@ -17,10 +17,6 @@
 * number of session resets? Only if we do not switch local storage of OAuth. At least look at changing the 30 day limit.
 * number links shared by F1 as total of links shared on service per day, week, month? Need to read tweets for this one.
 
-## "1 week has passed" update release
-
-Includes: oauth info on client, bitly account settings, Linux select issue, no more DB
-
 ## Next release
 
 * Write up manual test plan - James
