@@ -1,5 +1,4 @@
 
-
 Simple Human Accessible Resource Exchange (SHARE)
 -------------------------------------------------
 
