@@ -21,17 +21,11 @@
 
 Includes: oauth info on client, bitly account settings, Linux select issue, no more DB
 
-Left to do:
+## Next release
 
 * Write up manual test plan - James
 * Write up bugzilla bug for linux selectbox issue: https://github.com/mozilla/f1/issues/#issue/53 - James
-* Deliver some preliminary metrics from first week of use - Gozer
-  * Number of accounts?
-  * Number of shares per day?
 * Put longer expiration times on /version resources - Gozer
-
-## Next release
-
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
   * Mock replay server - Mark
 * A way to track unique id but still protect privacy - Mark
@@ -53,7 +47,8 @@ Left to do:
   * Twitter needs to do @name completion?
 * Posting to a friends wall on Facebook (needs AC work)
 * Allow multiple accounts per service
-
+* Bug fixes
+  * From addon review: chagne ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
 ## Task bucket
 
 * Making restartless add-on, depends on AC work.
