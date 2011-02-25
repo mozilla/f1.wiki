@@ -37,6 +37,7 @@
   * Do not show autocomplete for subject.
   * Get autocomplete working for google apps for domains.
   * get rid of AutoCompleteWidget, or maybe switch to html5 autocomplete? - James
+  * two email addresses with same name, only one is shown in autocomplete? Make sure both are shown.
   * autocomplete on gmail: number and names combined? Is it upgrade from previous extension, did the format change? If clear localStorage data and then reload, it corrects itself. The localStorage data seems fine.
   * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
