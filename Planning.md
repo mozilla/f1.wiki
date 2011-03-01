@@ -32,13 +32,7 @@
 * Put longer expiration times on /version resources - Gozer
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
   * Mock replay server - Mark
-* A way to track unique id but still protect privacy - Mark
-  * Standard metrics header FE sends to the API calls?
 * Add in OExchange support. Andy/James UI, Shane BE, discovery?
-* Other extensibility?
-  * generic oauth
-  * tumblr?
-  * Google Reader?
 * Autocomplete reworking
   * Multiple ac lists per service
   * Get autocomplete working for google apps for domains.
@@ -46,17 +40,21 @@
   * If tab used, use first autocomplete entry?
   * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
-* Posting to a friends wall on Facebook (needs AC work)
 * Allow multiple accounts per service
 * Bug fixes
   * Yahoo captcha display needs to be fixed.
   * Look in github issues list: bugs filed by Mark found from logs.
   * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
-  * Create a table of errors, translate to a custom error, or pass through if its a localized message.
 
 ## Task bucket
 
+* Posting to a friends wall on Facebook (needs AC work)
+* Other extensibility?
+  * generic oauth
+  * tumblr?
+  * Google Reader?
 * Making restartless add-on, depends on AC work.
+* Create a table of errors, translate to a custom error, or pass through if its a localized message. - Mark
 * Implement preload, but delay until after xul startup - James
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
 * Make pass at how present the metrics - Andy/Bryan
