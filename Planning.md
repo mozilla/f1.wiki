@@ -49,6 +49,7 @@
 * Posting to a friends wall on Facebook (needs AC work)
 * Allow multiple accounts per service
 * Bug fixes
+  * Yahoo captcha display needs to be fixed.
   * Look in github issues list: bugs filed by Mark found from logs.
   * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
   * Create a table of errors, translate to a custom error, or pass through if its a localized message.
