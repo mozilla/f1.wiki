@@ -33,19 +33,14 @@
   * Google Reader?
 * Autocomplete reworking
   * Multiple ac lists per service
-  * Move to content DOM AC, instead of XUL
-  * Do not show autocomplete for subject.
   * Get autocomplete working for google apps for domains.
-  * get rid of AutoCompleteWidget, or maybe switch to html5 autocomplete? - James
-  * two email addresses with same name, only one is shown in autocomplete? Make sure both are shown.
-  * autocomplete on gmail: number and names combined? Is it upgrade from previous extension, did the format change? If clear localStorage data and then reload, it corrects itself. The localStorage data seems fine.
   * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
-  * Twitter needs to do @name completion?
 * Posting to a friends wall on Facebook (needs AC work)
 * Allow multiple accounts per service
 * Bug fixes
-  * From addon review: chagne ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
+  * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
+
 ## Task bucket
 
 * Making restartless add-on, depends on AC work.
