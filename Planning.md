@@ -46,6 +46,7 @@
 * Posting to a friends wall on Facebook (needs AC work)
 * Allow multiple accounts per service
 * Bug fixes
+  * Look in github issues list: bugs filed by Mark found from logs.
   * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
 
 ## Task bucket
