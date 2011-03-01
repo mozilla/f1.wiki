@@ -19,6 +19,13 @@
 
 ## Next release
 
+### Release Notes
+
+* Faster sharing by closing the panel on share.
+* Better autocomplete.
+* Better handling of when server is not available/browser offline.
+
+### Tasks
 * Write up manual test plan - James
 * Write up bugzilla bug for linux selectbox issue: https://github.com/mozilla/f1/issues/#issue/53 - James
 * Put longer expiration times on /version resources - Gozer
