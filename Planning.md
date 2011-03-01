@@ -26,6 +26,7 @@
 * Better handling of when server is not available/browser offline.
 
 ### Tasks
+
 * Write up manual test plan - James
 * Write up bugzilla bug for linux selectbox issue: https://github.com/mozilla/f1/issues/#issue/53 - James
 * Put longer expiration times on /version resources - Gozer
@@ -41,6 +42,8 @@
 * Autocomplete reworking
   * Multiple ac lists per service
   * Get autocomplete working for google apps for domains.
+  * Validate contacts before send.
+  * If tab used, use first autocomplete entry?
   * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
 * Posting to a friends wall on Facebook (needs AC work)
@@ -48,6 +51,7 @@
 * Bug fixes
   * Look in github issues list: bugs filed by Mark found from logs.
   * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
+  * Create a table of errors, translate to a custom error, or pass through if its a localized message.
 
 ## Task bucket
 
