@@ -27,6 +27,7 @@
 
 ### Tasks
 
+* Update buttons for F1 for the status and error states, work on identity - Bryan and Andy.
 * Write up manual test plan - James
 * Write up bugzilla bug for linux selectbox issue: https://github.com/mozilla/f1/issues/#issue/53 - James
 * Put longer expiration times on /version resources - Gozer
