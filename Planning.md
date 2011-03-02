@@ -43,6 +43,7 @@
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
 * Allow multiple accounts per service
 * Bug fixes
+  * Integrate video support from Bryan: https://github.com/mozilla/f1/commits/feature%2Fvideo-embed - James
   * Yahoo captcha display needs to be fixed.
   * Fix error display on settings page.
   * Look in github issues list: bugs filed by Mark found from logs.
