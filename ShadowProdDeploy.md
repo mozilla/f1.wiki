@@ -8,6 +8,8 @@
 
 ## Deploying to Shadow Prod
 
+NOTIFY ADD-ON FOLKS OF IMMINENT RELEASE to get a review of the addon.
+
 * git checkout develop
 * git pull origin develop
 * git flow release start 0.0.0
