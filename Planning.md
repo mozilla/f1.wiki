@@ -43,6 +43,7 @@
 * Allow multiple accounts per service
 * Bug fixes
   * Yahoo captcha display needs to be fixed.
+  * Fix error display on settings page.
   * Look in github issues list: bugs filed by Mark found from logs.
   * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
 
