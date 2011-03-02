@@ -49,6 +49,10 @@
 
 ## Task bucket
 
+* Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
+  * Logging data
+  * remove session and old oauth server storage, or at least make sure FF4 paths are session-less.
+  * gunicorn?
 * Posting to a friends wall on Facebook (needs AC work)
 * Other extensibility?
   * generic oauth
@@ -57,10 +61,6 @@
 * Making restartless add-on, depends on AC work.
 * Create a table of errors, translate to a custom error, or pass through if its a localized message. - Mark
 * Implement preload, but delay until after xul startup - James
-* Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
-  * Logging data
-  * remove session and old oauth server storage
-  * gunicorn?
 * Make pass at how present the metrics - Andy/Bryan
 * Better feedback mechanism? Single text field UI? - Andy
   * use log api?
