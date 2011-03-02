@@ -36,6 +36,7 @@
 * Add in OExchange support. Andy/James UI, Shane BE, discovery?
 * Autocomplete reworking
   * Multiple ac lists per service
+  * If no matches, offer a refresh button for contacts, but only show it after first no-match. - James
   * Get autocomplete working for google apps for domains.
   * Validate contacts before send.
   * If tab used, use first autocomplete entry?
