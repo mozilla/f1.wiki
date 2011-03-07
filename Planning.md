@@ -21,6 +21,7 @@
 
 ### Release Notes
 
+* Allow multiple accounts per service.
 * Faster sharing by closing the panel on share.
 * Better autocomplete.
 * Better handling of when server is not available/browser offline.
@@ -33,12 +34,7 @@
 * Put longer expiration times on /version resources - Gozer
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
   * Mock replay server - Mark
-* Autocomplete reworking
-  * Is autocomplete refresh too annoying/confusing on email send?
-  * If tab used, use first autocomplete entry?
-* Allow multiple accounts per service
 * Bug fixes
-  * force_login for twitter causes an error in oauth/base.py, around line 74 - Shane
   * TextLimit is not updated on URL changes. - James
   * Integrate video support from Bryan: https://github.com/mozilla/f1/commits/feature%2Fvideo-embed - James
   * Yahoo captcha display needs to be fixed.
