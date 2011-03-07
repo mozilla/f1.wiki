@@ -34,7 +34,6 @@
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
   * Mock replay server - Mark
 * Autocomplete reworking
-  * Get autocomplete working for google apps for domains.
   * Validate contacts before send.
   * Is autocomplete refresh too annoying/confusing on email send?
   * If tab used, use first autocomplete entry?
@@ -45,7 +44,6 @@
   * Integrate video support from Bryan: https://github.com/mozilla/f1/commits/feature%2Fvideo-embed - James
   * Yahoo captcha display needs to be fixed.
   * Fix error display on settings page.
-  * Look in github issues list: bugs filed by Mark found from logs.
   * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
 
 ## Task bucket
