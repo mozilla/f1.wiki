@@ -36,9 +36,9 @@
 * Autocomplete reworking
   * Is autocomplete refresh too annoying/confusing on email send?
   * If tab used, use first autocomplete entry?
-  * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
 * Allow multiple accounts per service
 * Bug fixes
+  * force_login for twitter causes an error in oauth/base.py, around line 74 - Shane
   * TextLimit is not updated on URL changes. - James
   * Integrate video support from Bryan: https://github.com/mozilla/f1/commits/feature%2Fvideo-embed - James
   * Yahoo captcha display needs to be fixed.
@@ -59,6 +59,7 @@
 * Making restartless add-on, depends on AC work.
 * Create a table of errors, translate to a custom error, or pass through if its a localized message. - Mark
   * May have custom UI actions too: for instance, if bad email address, highlight the email field, don't do a full status div.
+  * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
 * Implement preload, but delay until after xul startup - James
 * Make pass at how present the metrics - Andy/Bryan
 * Better feedback mechanism? Single text field UI? - Andy
