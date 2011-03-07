@@ -33,13 +33,11 @@
 * Put longer expiration times on /version resources - Gozer
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
   * Mock replay server - Mark
-* Add in OExchange support. Andy/James UI, Shane BE, discovery?
 * Autocomplete reworking
-  * If no matches, offer a refresh button for contacts, but only show it after first no-match. - James
   * Get autocomplete working for google apps for domains.
   * Validate contacts before send.
+  * Is autocomplete refresh too annoying/confusing on email send?
   * If tab used, use first autocomplete entry?
-  * For mail contacts, open-ended direct sending, remember any new addresses from a successful send.
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
 * Allow multiple accounts per service
 * Bug fixes
