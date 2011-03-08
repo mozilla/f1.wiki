@@ -19,7 +19,15 @@ There are two test systems that can be used:
 
 ## Staging
 
-The Staging server can be tested by XXXXXXXXXXX
+The Staging server can be tested by installing the add-on from [[http://f1-staging.mozillamessaging.com/]].
+
+**NOTE** this version of the extension defaults to talking to the staging server, and does not update itself. Please **UNINSTALL IT** when you are done testing on staging.
+
+If you are using the release version of the extension, in your Firefox about:config you'll need to change the following setting from `prod` to `staging`
+
+`extensions.ffshare@mozilla.org.system = staging`
+
+**Change this back to `prod` when you are done testing on staging**
 
 ## Shadow Production
 
@@ -76,6 +84,7 @@ Specific tests to try:
 ## Text Counter
 
 * For services that have text counters, like Twitter and Facebook, confirm they work, and are cleared after a share.
+* The text counter should update correctly across pages: if a page has its own short URL then the text counter should update accordingly to account for its length.
 
 ## Mail Messages
 
@@ -84,6 +93,23 @@ Specific tests to try:
 ## Reset
 
 * After a share, confirm that the next display of the F1 UI is reset.
+
+## Multiple Accounts
+
+* Confirm multiple accounts of a particular type can be set up.
+* Each one should have its own autocomplete list.
+
+## Contacts update
+
+* If the autocomplete does not match the typed in text, there should be a button to allow refreshing the contacts. Confirm that it works. Once the button is offered once per page shared, it is not shown again.
+
+## Autocomplete
+
+* Make sure that typing, then pressing Tab grabs the first item in the autocomplete and puts it in the field.
+
+## Video sharing
+
+* Confirm a video share of a YouTube and Vimeo video on Facebook shows the videos inline and that they are playable.
 
 ## Error messages
 
@@ -128,9 +154,7 @@ Specific tests to try:
 ------------
 
 
-Here are the steps for manual testing of [[Mozilla F1|https://github.com/mozilla/f1]]
-
-# Staging
+# Reference material
 
  
 ## Create a new Firefox profile.
@@ -150,30 +174,6 @@ Start the new Firefox profile from the command line (this prevents the new profi
 ```console
   /Applications/Firefox.app/Contents/MacOS/firefox-bin -P f1
 ```
-
-## Go to the F1 Staging server
-
-[[https://f1-staging.mozillamessaging.com/]]
-
-## Install the F1 add-on
-
-There may be a development version to install, otherwise you can just use the Install button provided
-
-## Change your settings to the staging server
-
-In your Firefox about:config you'll need to change the following setting from `prod` to `staging`
-
-`extensions.ffshare@mozilla.org.system = staging`
-
-## Try setting up your accounts
-
-Go through each account available in the [[settings page|https://f1-staging.mozillamessaging.com/settings/]] and add it to your system
-
-## Try sharing on each account
-
-With each (test) account try sharing a page.
-
-*Note*: for email systems try sharing with one person and then also with multiple people
 
 ## Delete testing profile
 
