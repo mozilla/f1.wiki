@@ -25,13 +25,11 @@
 * Faster sharing by closing the panel on share.
 * Better autocomplete.
 * Better handling of when server is not available/browser offline.
+* Better sharing of videos on Facebook
 
 ### Tasks
 
 * Update buttons for F1 for the status and error states - Bryan.
-* Bug fixes
-  * Integrate video support from Bryan: https://github.com/mozilla/f1/commits/feature%2Fvideo-embed - James
-  * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
 
 ## Task bucket
 
@@ -50,7 +48,8 @@
 * Put longer expiration times on /version resources - Gozer
 * Make progress on the [Test Plan](https://github.com/mozilla/f1/wiki/Testing-Plan) - James/Shane
   * Mock replay server - Mark
-* Making restartless add-on, depends on AC work.
+* Making restartless add-on.
+  * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
 * Create a table of errors, translate to a custom error, or pass through if its a localized message. - Mark
   * May have custom UI actions too: for instance, if bad email address, highlight the email field, don't do a full status div.
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
