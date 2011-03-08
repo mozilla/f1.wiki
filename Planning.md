@@ -28,14 +28,14 @@
 
 ### Tasks
 
-* Update buttons for F1 for the status and error states, work on identity - Bryan and Andy.
+* Update buttons for F1 for the status and error states - Bryan.
 * Bug fixes
   * Integrate video support from Bryan: https://github.com/mozilla/f1/commits/feature%2Fvideo-embed - James
-  * Fix error display on settings page.
   * From addon review: change ffshare and FFSHARE_EXT_ID to be more F1-specific names, the existing names are seen as too general.
 
 ## Task bucket
 
+* Work on F1 identity - Andy
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
   * Logging data
   * remove session and old oauth server storage, or at least make sure FF4 paths are session-less.
