@@ -75,6 +75,7 @@ Once candidate is ready on staging:
 * Sharing same message across services?
 * Make it seem faster by closing the panel on send, communicate errors via notification bar?
 * Figure out how to communicate changes & important info with F1 users.  downtime, upgrades, etc.
+* Better connecting dialog, see https://github.com/mozilla/f1/issues/32
 
 ## Improving the user experience
 
