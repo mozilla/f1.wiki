@@ -32,6 +32,7 @@
 * Bitly limit - Bryan
 * Notification bar state - Shane
 * Status storage - Shane/James
+* Contact with multiple email addresses - does it work, the group thread from Aaron - James
 
 ## Task bucket
 
