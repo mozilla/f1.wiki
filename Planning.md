@@ -33,7 +33,8 @@
   * check on bitly itself, using the bitly account.
 * Notification bar state - Shane
 * Status storage - Shane/James
-* Contact with multiple email addresses - does it work, the group thread from Aaron - James
+
+Once candidate is ready on staging:
 
 * usertesting.com
 * Notify addons person of prereview
