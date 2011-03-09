@@ -74,6 +74,7 @@ Once candidate is ready on staging:
   * Focus in text area after doorhanger opens
 * Sharing same message across services?
 * Make it seem faster by closing the panel on send, communicate errors via notification bar?
+* Figure out how to communicate changes & important info with F1 users.  downtime, upgrades, etc.
 
 ## Improving the user experience
 
