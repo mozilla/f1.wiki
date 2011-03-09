@@ -29,7 +29,9 @@
 
 ### Tasks
 
-* Update buttons for F1 for the status and error states - Bryan.
+* Bitly limit - Bryan
+* Notification bar state - Shane
+* Status storage - Shane/James
 
 ## Task bucket
 
