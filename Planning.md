@@ -31,8 +31,6 @@
 
 * Bitly limit - Bryan
   * check on bitly itself, using the bitly account.
-* Notification bar state - Shane
-* Status storage - Shane/James
 
 Once candidate is ready on staging:
 
