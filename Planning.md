@@ -30,9 +30,14 @@
 ### Tasks
 
 * Bitly limit - Bryan
+  * check on bitly itself, using the bitly account.
 * Notification bar state - Shane
 * Status storage - Shane/James
 * Contact with multiple email addresses - does it work, the group thread from Aaron - James
+
+* usertesting.com
+* Notify addons person of prereview
+* notify f1 group and staff about imminent release
 
 ## Task bucket
 
