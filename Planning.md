@@ -21,32 +21,25 @@
 
 ### Release Notes
 
-* Allow multiple accounts per service.
-* Faster sharing by closing the panel on share.
-* Better autocomplete.
-* Better handling of when server is not available/browser offline.
-* Better sharing of videos on Facebook
-
 ### Tasks
 
-* Bitly limit - Bryan
-  * check on bitly itself, using the bitly account.
 
-Once candidate is ready on staging:
-
-* usertesting.com
-* Notify addons person of prereview
-* notify f1 group and staff about imminent release
 
 ## Task bucket
 
-* Autocomplete: select second item, press tab, then the *first* item is inserted, not the selected item. Works fine if Enter is used. - James
+* Bitly limit - Bryan
+  * check on bitly itself, using the bitly account.
 * Work on F1 identity - Andy
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
   * Logging data
   * remove session and old oauth server storage, or at least make sure FF4 paths are session-less.
   * gunicorn?
 * Posting to a friends wall on Facebook (needs AC work)
+* Autocomplete: add timeout and error handler to close down the spinner if there is a problem - James
+* Make sure new profile does not get mixed content warning on ssl urls: - James
+* Autocomplete: Try capturing the Escape to not close the panel if escaping out of autocomplete: need event capture phase probably - does not work on bubble phase - James
+* Autocomplete: highlight first selection in the dropdown so that tab action is indicated.
+* Settings page: confusing on how to leave the page: done button above the fold?
 * Other extensibility?
   * generic oauth
   * tumblr?
