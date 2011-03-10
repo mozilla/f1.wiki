@@ -40,7 +40,7 @@ Once candidate is ready on staging:
 
 ## Task bucket
 
-* If switch tab during the share, the share button state stays glowing on old tab, and the new tab is what is bookmarked.
+* Autocomplete: select second item, press tab, then the *first* item is inserted, not the selected item. Works fine if Enter is used. - James
 * Work on F1 identity - Andy
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
   * Logging data
