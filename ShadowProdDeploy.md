@@ -8,7 +8,7 @@
 
 ## Deploying to Shadow Prod
 
-NOTIFY ADD-ON FOLKS OF IMMINENT RELEASE to get a review of the addon.
+NOTIFY ADD-ON FOLKS OF IMMINENT RELEASE to get a review of the addon. Contact jorgev in #addons a day before saying a new version will be coming out. He may say just to ping him the day of for a quick review.
 
 * git checkout develop
 * git pull origin develop
