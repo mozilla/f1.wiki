@@ -54,6 +54,7 @@
 * Create a table of errors, translate to a custom error, or pass through if its a localized message. - Mark
   * May have custom UI actions too: for instance, if bad email address, highlight the email field, don't do a full status div.
   * Services that only allow direct messages to a certain set, should not allow sending to arbitrary others: twitter, linked in, others?
+* If show "server not available" message, make sure it is cleared while in that tab on each panel open, make sure it does not "get stuck".
 * Implement preload, but delay until after xul startup - James
 * Make pass at how present the metrics - Andy/Bryan
 * Better feedback mechanism? Single text field UI? - Andy
