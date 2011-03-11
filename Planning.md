@@ -27,8 +27,6 @@
 
 ## Task bucket
 
-* Bitly limit - Bryan
-  * check on bitly itself, using the bitly account.
 * Work on F1 identity - Andy
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
   * Logging data
@@ -39,6 +37,7 @@
 * Make sure new profile does not get mixed content warning on ssl urls: - James
 * Autocomplete: Try capturing the Escape to not close the panel if escaping out of autocomplete: need event capture phase probably - does not work on bubble phase - James
 * Autocomplete: highlight first selection in the dropdown so that tab action is indicated.
+* Autocomplete: allow @ completion in the text area for public twitter sends.
 * Settings page: confusing on how to leave the page: done button above the fold?
 * Other extensibility?
   * generic oauth
