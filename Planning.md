@@ -33,8 +33,6 @@
   * remove session and old oauth server storage, or at least make sure FF4 paths are session-less.
   * gunicorn?
 * Posting to a friends wall on Facebook (needs AC work)
-* Autocomplete: add timeout and error handler to close down the spinner if there is a problem - James
-* Make sure new profile does not get mixed content warning on ssl urls: - James
 * Autocomplete: Try capturing the Escape to not close the panel if escaping out of autocomplete: need event capture phase probably - does not work on bubble phase - James
 * Autocomplete: highlight first selection in the dropdown so that tab action is indicated.
 * Autocomplete: allow @ completion in the text area for public twitter sends.
