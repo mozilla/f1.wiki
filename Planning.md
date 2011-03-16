@@ -27,6 +27,7 @@
 
 ## Task bucket
 
+* RSS feed does not updated on production? A cross domain https issue? - James
 * Work on F1 identity - Andy
 * Target getting F1 on FF4beta upgrade page instead of higher profile entry points - Bryan
   * Logging data
