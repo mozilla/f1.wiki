@@ -1,0 +1,1 @@
+* server-share-send: application that receives sharing requests
