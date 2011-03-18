@@ -128,14 +128,8 @@ This message is a response to the **generateBase64Preview** message sent from th
 
 ## Action Items
 
-* [Bug 642658]((https://bugzilla.mozilla.org/show_bug.cgi?id=642658) Convert fragment ID initialization to postMessage (part of v1 of the data API work).
+* [Bug 642658]((https://bugzilla.mozilla.org/show_bug.cgi?id=642658): Convert fragment ID initialization to postMessage (part of v1 of the data API work).
     * Just use the getShareState and shareState for this info? Just have the addon always send shareState on a page change.
-* Communicate the version of the data API in the postMessage, and then try to take actions to get them to be equal:
-    * The web app can try to refresh itself to make sure it is at the right version (an older cached version may be currently loaded).
-    * The addon can try to trigger an update of itself.
-* [Bug 643005](https://bugzilla.mozilla.org/show_bug.cgi?id=643005) The addon should create a whitelist of messages it accepts instead of using a property name check on the sharePanel object, since that object has other private properties which should not be callable from the web app.
-* Convert updateStatus to use an object with named properties instead of an array.
-* The addon needs to be sure the addEventListener("message") work is done each time the web app content reloads, which happens occasionally as it tries to update itself. Right now window.addEventListener is used. See if this works across page refreshes, and if so, only do the addEventListener work once.
-
-
-
+* [Bug 643005](https://bugzilla.mozilla.org/show_bug.cgi?id=643005): The addon should create a whitelist of messages it accepts instead of using a property name check on the sharePanel object, since that object has other private properties which should not be callable from the web app.
+* [Bug 643008](https://bugzilla.mozilla.org/show_bug.cgi?id=643008): Convert updateStatus to use an object with named properties instead of an array.
+* [Bug 643010](https://bugzilla.mozilla.org/show_bug.cgi?id=643010): The addon needs to be sure the addEventListener("message") work is done each time the web app content reloads, which happens occasionally as it tries to update itself. Right now window.addEventListener is used. See if this works across page refreshes, and if so, only do the addEventListener work once.
