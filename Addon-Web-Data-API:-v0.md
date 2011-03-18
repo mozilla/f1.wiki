@@ -31,34 +31,38 @@ The web app loads the "dispatch" module from scripts/dispatch.js, and calls disp
 
 dispatch.sub will only process message events that come from the exact domain of the page that loaded dispatch, or from "chrome://browser". There is an optional targetOrigin argument to dispatch.sub() that can be passed, which is useful for listening to the OAUTH window results, but the main point is that a message event.origin check is always done.
 
-## Messages
+## Message Passing
 
-This is the list of messages that can be passed today. They can be found by looking for **dispatch.pub** in the web/dev directory. Some of the dispatch.pub messages are used just for web app communication, so the name of the topic in the dispatch.pub needs to be matched against the addon's **sharePanel** properties.
+Messages passed from the web to the addon can be found by looking for **dispatch.pub** in the web/dev directory. Some of the dispatch.pub messages are used just for web app communication, so the name of the topic in the dispatch.pub needs to be matched against the addon's **sharePanel** properties.
 
-### sizeToContent [from web]
+Messages passed from the addon to the web can be found in the addon's panel.js file by looking for **postMessage**.
+
+## Message From Web
+
+### sizeToContent
 
 Data: none
 
 Asks the addon to resize the panel because the content size has changed. The panel inspects the size of the web app content and changes the panel size accordingly.
 
-### hide [from web]
+### hide
 
 Data: none
 
 Hides the panel, but keeps the shareState info for the current tab.
 
-### close [from web]
+### close
 
 Data: none
 
 Hides the panel, and clears the shareState info for the current tab.
 
 
-### updateStatus [from web]
+### updateStatus
 
 Data: Array, where the following array positions have values:
 
-* **0**: status, a Number. Valid values are:    
+* **0**: status, a Number. Corresponds to the SHARE_STATE values:    
     * 0: SHARE_DONE
     * 1: SHARE_START
     * 2: SHARE_ERROR
@@ -66,27 +70,50 @@ Data: Array, where the following array positions have values:
 * **2**: message, a String. If an error, this message will be the error message.
 * **3***: url, a String. The URL that was shared.
 
-### success [from web]
+### success
 
 ???????
 
 
 
 
-### prefChanged [from web]
+### getShareState
 
-Data (Object):
+Data: none
+
+Asks the addon for the current shareState for the page. This is useful for when the web app needs to restore correctly from an error. The panel is usually hidden when the share error occurs, and the user may have changed tabs. So the addon remembers any error state and other info about the page in a shareState variable that is stored per-browser tab by the addon. This data is only stored in memory, it is removed on page restart, or if there is a successful share. See **shareState** message from the addon for more info on the structure of the shareState data.
+
+### prefChanged
+
+Data: Object:
 
 * **name**: String. The preference ID. Just the last dot-part of the preference name. The addon will prepend **"extensions." + FFSHARE_EXT_ID + "."** to the name before calling Application.prefs.setValue().
 * **value**: variable. The value for the pref.
 
+## Message From Addon
 
+### shareState
 
+Data: Object
 
+This message is a response to the **getShareState** message sent from the web app. It returns the the stored shareState for the current tab. shareState is a JS object that has the following properties:
+
+**shareState**:
+
+* **options**: Object. The JS object representation of the options passed to the web app via the fragment ID.
+* **status**: Number. One of the SHARE_STATE values. See **updateStatus** for the values of SHARE_STATE.
+* **open**: Boolean. Indicates if the panel should be open for the current tab.
+
+### base64Preview
+
+Data: String. A data: URL for the base64 preview of a page.
+
+This message is a response to the **generateBase64Preview** message sent from the web app. A base64 data: URL of a preview of the page, or image that the page specifies as a representation of the page. Only used when sharing a page with an email service, so that a picture can be embedded in the email. It is an async operation to generate the preview, and it is only needed if the user has configured a mail service. Therefore, the creation of the page share options avoids doing the work to help speed up the response time for displaying the correct share information.
 
 ## Action Items
 
 * Convert fragment ID initialization to postMessage (part of v1 of the data API work).
+    * Just use the getShareState and shareState for this info? Just have the addon always send shareState on a page change.
 * Communicate the version of the data API in the postMessage, and then try to take actions to get them to be equal:
     * The web app can try to refresh itself to make sure it is at the right version (an older cached version may be in play).
     * The addon can try to trigger an update of itself.
