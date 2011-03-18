@@ -72,9 +72,17 @@ Data: Array, where the following array positions have values:
 
 ### success
 
-???????
+Data: Object:
 
+* **domain**: String. The share service domain. Valid values can be found in web/dev/scripts/services.js.
+* **username**: String. The username of the user on the service domain.
+* **userid**: String. Some services have an ID that id different from the username.
+* **url**: String. The URL of the page that was shared. Used for bookmarking.
+* **service**: The "name" of the service. Used for bookmarking. The value of the name field can be found in web/dev/scripts/services.js.
 
+Sent when the share succeeds. Closes the panel and updates the shareState for that tab.
+
+The domain, username and userid taken together form a unique identifier for which account on which service was used to do the share.
 
 ### prefChanged
 
@@ -89,7 +97,7 @@ Data: none
 
 Asks the addon for the current shareState for the page. This is useful for when the web app needs to restore correctly from an error. The panel is usually hidden when the share error occurs, and the user may have changed tabs. So the addon remembers any error state and other info about the page in a shareState variable that is stored per-browser tab by the addon. This data is only stored in memory, it is removed on page restart, or if there is a successful share. See **shareState** message from the addon for more info on the structure of the shareState data.
 
-## generateBase64Preview
+### generateBase64Preview
 
 Data: String. The image URL to use in generating the preview.
 
