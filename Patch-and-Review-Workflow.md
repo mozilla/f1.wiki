@@ -12,9 +12,8 @@ Changes to the ``develop`` branch that haven't been reviewed will be backed out 
 
 0. Before you submit your work for review, ensure your ``bug/123456`` branch merges without conflicts!
 1. To ask for review, create a GitHub pull request from your ``bug/123456`` branch to the ``develop`` branch (*Warning*: the GitHub pull request interface has the base branch on the left).
-2. Attach a dummy file to the bug that points to the GitHub pull request. Atul Varma's bzpatch tool from his [pybugzilla](https://github.com/toolness/pybugzilla) repository can automate this nicely:
-> ``bzpatch pullreq 123456 https://github.com/mozilla/client-share-web/pull/49``
-3. Set the r? flag on that file to whoever you want to review your changes.
+2. Attach a dummy file to the bug that points to the GitHub pull request and request review. Atul Varma's bzpatch tool from philikon's [pybugzilla](https://github.com/philikon/pybugzilla) repository can automate this nicely:
+> ``bzpatch pullreq 123456 https://github.com/mozilla/client-share-web/pull/49`` :philikon
 4. If the reviewer has follow-up comments, continue to work in the ``bug/123456`` branch, obsolete the previous pull request (incl. the corresponding file in bugzilla) and repeat these steps.
 
 ## How to review and land
