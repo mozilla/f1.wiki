@@ -3,7 +3,7 @@ These pages might be useful for developers interested in F1
   * [[navigator share api]] for the JavaScript navigator.share() proposal
   * [[Page Meta Properties]] for the <meta> tag information sites need
   * [[Repositories]]
-  * [[Review workflow]]
+  * [[Patch and Review workflow]]
   * [[Testing-Plan]] Our overall testing approach
   * [[Manual-Test-Plan]] Manual test plan
 
