@@ -39,5 +39,8 @@ Example: ``git merge --no-ff -m "Bug 123456 - Frobnicate the blerghmark into the
 
 ## Review guidelines
 
-* Ensure code adheres to [Mozilla coding style](https://developer.mozilla.org/En/Mozilla_Coding_Style_Guide)
+* Ensure code adheres to relevant coding style:
+> * add-on: [Mozilla coding style](https://developer.mozilla.org/En/Mozilla_Coding_Style_Guide)
+> * web: same as above plus modern cross-browser compliance and [JSLint](http://www.jslint.com) compliance
+> * server: PEP8
 * All changes need appropriate test coverage (you touch it, you own it!)
