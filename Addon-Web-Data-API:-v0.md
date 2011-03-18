@@ -33,17 +33,20 @@ dispatch.sub will only process message events that come from the exact domain of
 
 ## Messages
 
-This is the list of messages that can be passed today:
+This is the list of messages that can be passed today. They can be found by looking for **dispatch.pub** in the web/dev directory. Some of the dispatch.pub messages are used just for web app communication, so the name of the topic in the dispatch.pub needs to be matched against the addon's **sharePanel** properties.
 
 ### sizeToContent
 
 From: **web**
 Data: none
 
-### sizeToContent
+### prefChanged
 
 From: **web**
-Data: none
+Data:
+* **name**: String. The preference ID. Just the last dot-part of the preference name. The addon will prepend **"extensions." + FFSHARE_EXT_ID + "."** to the name before calling Application.prefs.setValue().
+* **value**: variable. The value for the pref.
+
 
 
 
