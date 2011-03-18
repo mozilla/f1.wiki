@@ -1,6 +1,6 @@
 The share addon and share web app communicate with each other via [postMessage](https://developer.mozilla.org/en/DOM/window.postMessage).
 
-Currently (as of March 3/18/2011), the addon initializes the web app by changing the URL of the browser element that contains the web UI. It uses a fragment ID (the #part of an URL) to communicate the page options to the web app, in normal URL-encoded format (name=value&name=value). The web app then converts the name value pairs into a JS object and use it to initialize the page contents: display of the share thumbnail, the URL and description of the page being shared.
+Currently (as of March 3/18/2011), the addon initializes the web app by changing the URL of the browser element that contains the web UI. It uses a fragment ID (the #part of an URL) to communicate the page options to the web app. The page options are send in the fragment ID as "#options=[encodeURIComponent(JSON.stringify(options))]. The web app then uses JSON.parse() on the options= value to create an object and use it to initialize the page contents: display of the share thumbnail, the URL and description of the page being shared.
 
 However, that fragment ID communication will be converted to the postMessage API in v1 of the data API, see **Action Items** at the end.
 
@@ -17,7 +17,7 @@ So a topic publication can only have one item of data passed to it. However, tha
 
 ### Addon
 
-The Addon observes "content-document-global-created", then creates a <browser> element to hold the web UI.
+The Addon observes "content-document-global-created", then sets the  a <browser> element to hold the web UI.
 
 When the observer fires, the addon tests the event to see if it was for the URL that matches the share web UI URL. If the URL matches, then browser.contentWindow.wrappedJSObject.addEventListener("message", function (evt) {}) to register a message listener for the web content.
 
@@ -132,7 +132,7 @@ This message is a response to the **generateBase64Preview** message sent from th
     * The addon can try to trigger an update of itself.
 * The addon should create a whitelist of messages it accepts instead of using a property name check on the sharePanel itself.
 * Convert updateStatus to use an object with named properties instead of an array.
-
+* The addon needs to be sure the addEventListener("message") work is done each time the web app content reloads, which happens occasionally as it tries to update itself. Right now window.addEventListener is used. See if this works across page refreshes, and if so, only do the addEventListener work once.
 
 
 
