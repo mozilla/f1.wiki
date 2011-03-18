@@ -35,15 +35,48 @@ dispatch.sub will only process message events that come from the exact domain of
 
 This is the list of messages that can be passed today. They can be found by looking for **dispatch.pub** in the web/dev directory. Some of the dispatch.pub messages are used just for web app communication, so the name of the topic in the dispatch.pub needs to be matched against the addon's **sharePanel** properties.
 
-### sizeToContent
+### sizeToContent [from web]
 
-From: **web**
 Data: none
 
-### prefChanged
+Asks the addon to resize the panel because the content size has changed. The panel inspects the size of the web app content and changes the panel size accordingly.
 
-From: **web**
-Data:
+### hide [from web]
+
+Data: none
+
+Hides the panel, but keeps the shareState info for the current tab.
+
+### close [from web]
+
+Data: none
+
+Hides the panel, and clears the shareState info for the current tab.
+
+
+### updateStatus [from web]
+
+Data: Array, where the following array positions have values:
+
+* **0**: status, a Number. Valid values are:    
+    * 0: SHARE_DONE
+    * 1: SHARE_START
+    * 2: SHARE_ERROR
+* **1**: statusId, a String. An opaque string for the addon, but it represents the DOM ID of the element that has the right status message to show the user, used primarily for errors.
+* **2**: message, a String. If an error, this message will be the error message.
+* **3***: url, a String. The URL that was shared.
+
+### success [from web]
+
+???????
+
+
+
+
+### prefChanged [from web]
+
+Data (Object):
+
 * **name**: String. The preference ID. Just the last dot-part of the preference name. The addon will prepend **"extensions." + FFSHARE_EXT_ID + "."** to the name before calling Application.prefs.setValue().
 * **value**: variable. The value for the pref.
 
@@ -58,6 +91,7 @@ Data:
     * The web app can try to refresh itself to make sure it is at the right version (an older cached version may be in play).
     * The addon can try to trigger an update of itself.
 * The addon should create a whitelist of messages it accepts instead of using a property name check on the sharePanel itself.
+* Convert updateStatus to use an object with named properties instead of an array.
 
 
 
