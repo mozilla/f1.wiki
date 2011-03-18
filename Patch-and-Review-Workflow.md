@@ -24,7 +24,7 @@ Changes to the ``develop`` branch that haven't been reviewed will be backed out 
 > * an explicit merge commit (no fast fowarding)
 > * an explicit log message according to the Mozilla conventions (copy the bug number and bug title from Bugzilla and append r=reviewer)
 
-Example: ``git merge --no-ff -m "Bug 123456 - Frobnicate the blerghmark into the pabblargh. r=somebody"``
+Example: ``git merge --no-ff -m "Bug 123456 - Frobnicate the blerghmark into the pabblargh. r=somebody" bug/123456``
 
 ## Who can review?
 
