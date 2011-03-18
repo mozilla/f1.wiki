@@ -1,9 +1,9 @@
 ## How to make changes
 
 1. Every change or set of changes must correspond to a bug. If there isn't a bug yet, [file one in the appropriate component](https://bugzilla.mozilla.org/enter_bug.cgi?product=Mozilla%20Services&op_sys=All&rep_platform=All):
-> * Server: Share
-> * Share: Firefox Client
-> * Share: Web Client
+> * [Server: Share](https://bugzilla.mozilla.org/enter_bug.cgi?product=Mozilla%20Services&op_sys=All&rep_platform=All&component=Server%3A%20Share)
+> * [Share: Firefox Client](https://bugzilla.mozilla.org/enter_bug.cgi?product=Mozilla%20Services&op_sys=All&rep_platform=All&component=Share%3A%20Firefox%20Client)
+> * [Share: Web Client](https://bugzilla.mozilla.org/enter_bug.cgi?product=Mozilla%20Services&op_sys=All&rep_platform=All&component=Share%3A%20Web%20Client)
 2. Create a branch for your bug called ``bug/123456`` where ``123456`` is the bug number. Commit your changes to that branch.
 
 Changes to the ``develop`` branch that haven't been reviewed will be backed out (modulo trivial stuff like whitespace fixes or typos in documentation).
