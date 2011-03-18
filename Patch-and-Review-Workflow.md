@@ -6,7 +6,7 @@
 > * Share: Web Client
 2. Create a branch for your bug called ``bug/123456`` where ``123456`` is the bug number. Commit your changes to that branch.
 
-Changes to the ``develop`` branch that haven't been reviewed yet will be backed out (modulo trivial stuff like whitespace fixes or typos in documentation).
+Changes to the ``develop`` branch that haven't been reviewed will be backed out (modulo trivial stuff like whitespace fixes or typos in documentation).
 
 ## How to submit changes for review
 
