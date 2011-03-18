@@ -68,7 +68,7 @@ Data: Array, where the following array positions have values:
     * 2: SHARE_ERROR
 * **1**: statusId, a String. An opaque string for the addon, but it represents the DOM ID of the element that has the right status message to show the user, used primarily for errors.
 * **2**: message, a String. If an error, this message will be the error message.
-* **3***: url, a String. The URL that was shared.
+* **3**: url, a String. The URL that was shared.
 
 ### success
 
@@ -76,6 +76,12 @@ Data: Array, where the following array positions have values:
 
 
 
+### prefChanged
+
+Data: Object:
+
+* **name**: String. The preference ID. Just the last dot-part of the preference name. The addon will prepend **"extensions." + FFSHARE_EXT_ID + "."** to the name before calling Application.prefs.setValue().
+* **value**: variable. The value for the pref.
 
 ### getShareState
 
@@ -83,12 +89,11 @@ Data: none
 
 Asks the addon for the current shareState for the page. This is useful for when the web app needs to restore correctly from an error. The panel is usually hidden when the share error occurs, and the user may have changed tabs. So the addon remembers any error state and other info about the page in a shareState variable that is stored per-browser tab by the addon. This data is only stored in memory, it is removed on page restart, or if there is a successful share. See **shareState** message from the addon for more info on the structure of the shareState data.
 
-### prefChanged
+## generateBase64Preview
 
-Data: Object:
+Data: String. The image URL to use in generating the preview.
 
-* **name**: String. The preference ID. Just the last dot-part of the preference name. The addon will prepend **"extensions." + FFSHARE_EXT_ID + "."** to the name before calling Application.prefs.setValue().
-* **value**: variable. The value for the pref.
+Email-based services can send an image preview of the page by using a base64-based data: URL for an image tag in the email. Sometimes this base64 data is not immediately available because the page being shared has specified an URL to an image that can represent the page. In that case, if the user has configured an email service, this message will be sent to the addon. See **base64Preview** message for more information.
 
 ## Message From Addon
 
