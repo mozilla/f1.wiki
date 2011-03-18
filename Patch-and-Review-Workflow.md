@@ -8,12 +8,35 @@
 
 ## How to submit changes for review
 
-1. To submit your work for review, create a GitHub pull request from your 'bug/123456' branch to the 'develop' branch (*Warning*: the GitHub pull request interface has the base branch on the left).
-2. 
+0. Before you submit your work for review, ensure your 'bug/123456' branch merges without conflicts!
+1. To ask for review, create a GitHub pull request from your 'bug/123456' branch to the 'develop' branch (*Warning*: the GitHub pull request interface has the base branch on the left).
+2. Attach a dummy file to the bug that points to the GitHub pull request. Atul Varma's bzpatch tool from his [pybugzilla](https://github.com/toolness/pybugzilla) repository can automate this nicely:
+> ``bzpatch pullreq 123456 https://github.com/mozilla/client-share-web/pull/49``
+3. Set the r? flag on that file to whoever you want to review your changes.
+4. If the reviewer has follow-up comments, continue to work in the 'bug/123456' branch, obsolete the previous pull request (incl. the corresponding file in bugzilla) and repeat these steps.
 
+## How to review and land
 
-Who can review?
+1. The reviewer can comment on the pull request.
+2. Once the work is accepted, the reviewer sets r+ in bugzilla.
+3. Given r+, either the original author or the reviewer merges the 'bug/123456' branch to 'develop' *with these options*:
+> * an explicit merge commit (no fast fowarding)
+> * an explicit log message according to the Mozilla conventions (copy the bug number and bug title from Bugzilla and append r=reviewer)
+> Example: ``git merge --no-ff -m "Bug 123456 - Frobnicate the blerghmark into the pabblargh. r=somebody"``
 
-Review guidelines
+## Who can review?
+
+* client-share-fx
+> * mixedpuppy
+> * philikon
+* client-share-web
+> * jrburke
+> * mixedpuppy
+* server-share-send
+* server-share-receive
+* ...
+
+## Review guidelines
+
 * Mozilla coding style
 * Test coverage
