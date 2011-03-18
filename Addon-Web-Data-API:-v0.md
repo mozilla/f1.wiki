@@ -2,7 +2,7 @@ The share addon and share web app communicate with each other via [postMessage](
 
 Currently (as of March 3/18/2011), the addon initializes the web app by changing the URL of the browser element that contains the web UI. It uses a fragment ID (the #part of an URL) to communicate the page options to the web app, in normal URL-encoded format (name=value&name=value). The web app then converts the name value pairs into a JS object and use it to initialize the page contents: display of the share thumbnail, the URL and description of the page being shared.
 
-However, that fragment ID communication will be part of v1 of the data API, see **Action Items** at the end.
+However, that fragment ID communication will be converted to the postMessage API in v1 of the data API, see **Action Items** at the end.
 
 ## Message Structure
 
