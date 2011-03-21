@@ -1,6 +1,7 @@
 These pages might be useful for developers interested in F1
 
   * [[navigator share api]] for the JavaScript navigator.share() proposal
+  * [[Addon Web Data API: v0]]
   * [[Page Meta Properties]] for the <meta> tag information sites need
   * [[Repositories]]
   * [[Patch and Review workflow]]
