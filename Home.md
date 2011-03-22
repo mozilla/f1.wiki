@@ -16,6 +16,7 @@ For those interested in developing F1
   * [[Patch and Review workflow]]
     * [[Testing-Plan]] Our overall testing approach
     * [[Addon Web Data API: v0]]
+    * [[F1 Web App Structure]]
   * [[Manual-Test-Plan]] Our old manual test plan for releases
 
 For those interested in the standardized `(Share)` button
