@@ -26,6 +26,11 @@ Changes to the ``develop`` branch that haven't been reviewed will be backed out 
 Example: ``git merge --no-ff -m "Bug 123456 - Frobnicate the blerghmark into the pabblargh. r=somebody" bug/123456``
 4. Paste a link to the merge changeset into the corresponding bug and mark the bug as RESOLVED FIXED.
 
+Be sure to clean up the branch after it has been merged:
+
+    git branch -d bug/123456
+    git push origin :bug/123456
+
 ## Who can review?
 
 * client-share-fx
