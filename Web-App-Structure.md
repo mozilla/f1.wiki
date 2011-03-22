@@ -19,7 +19,7 @@ All three pages use a general approach to their construction.
 The code lives in the F1 repository in the
 [web](https://github.com/mozilla/f1/tree/develop/web) directory.
 
-The development code is in the [web/dev](https://github.com/mozilla/f1/tree/develop/web/dev).
+The development code is in the [web/dev](https://github.com/mozilla/f1/tree/develop/web/dev) directory.
 Each production release that is deployed creates a versioned directory in the
 **web** directory, web/0.3.2, for example. This allows deploying the UI to new server
 boxes without having to run a "build" step.
@@ -32,7 +32,7 @@ Then, the add-on refers to links that do not have any server build on them,
 path request from the "current" location, so **/0.3.2/share/panel/index.html**.
 
 During development, index.html will have paths to its resources that start with **/dev/**,
-but during the build step done before deployment, those paths are converted to the
+but during a build step done before deployment, those paths are converted to the
 current server release version.
 
 For example, web/dev/share/panel/index.html will have a link tag like so:
@@ -43,8 +43,7 @@ Once the deployment build is run, the file in web/0.3.2/share/panel/index.html w
 
     <link rel="stylesheet" type="text/css" href="/0.3.2/share/panel/style.css">
 
-The build deployment is handled by the Makefile, and it is run via **make web**. That target
-will create the 0.3.2 directory in this example.
+The build deployment is handled by the [Makefile](https://github.com/mozilla/f1/blob/develop/Makefile), and it is run via **make web**. That target will create the web/0.3.2 directory in this example.
 
 The pages do not require a specialized server for processing, just a regular
 web server is used to serve the static files that make up the pages. Each page
@@ -88,7 +87,7 @@ not just Firefox, and the jQuery DOM API and plugins made it easier to develop t
 (function helpers), object.js (simple object inheritance), jig.js (HTML templating),
 and Widget.js (simple UI widget framework) are actively used.
 
-[JSLint](http://jslint.com/) is used on the JavaScript.
+The JavaScript files should conform to [JSLint](http://jslint.com/).
 [Komodo Edit](http://www.activestate.com/komodo-edit) (free) has a nice extension that allows
 easy running of JSLint from within the IDE.
 
@@ -118,19 +117,18 @@ Holds all the styles for the page, even for modular components like the AccountP
 * Loads modules to help assemble the page.
 * Sets up some methods to deal with displaying and sending status both from web actions and from the add-on.
 * Triggers a call to the accounts module to fetch the current accounts.
-* Creates a DOM ready ready listener via $(function () {}) near the bottom of the page to wire up some
+* Creates a DOM ready listener via $(function () {}) near the bottom of the page to wire up some
 event listeners, and to create a PageInfo widget to show the page's thumbnail and URL info.
 * Finally listens to "hashchange" events to update the UI when the URL/tab changes. The add-on will
 update the page's fragment ID (#part of the URL) when the UI is opened for another URL. The UI will
-then just update itself inline. This will likely change in the near future to using a postMessage type of
+then just update itself inline. This will likely change in the near future to use a postMessage type of
 communication, but the end result will be the same: listen to an event to do the UI update.
 
 The main modules in play:
 
 #### accounts
 
-[accounts](https://github.com/mozilla/f1/blob/develop/web/dev/scripts/accounts.js) fetches accounts. This is an async call, but right not since the data
-is stored in localStorage, it calls the callback right away.
+[accounts](https://github.com/mozilla/f1/blob/develop/web/dev/scripts/accounts.js) fetches accounts. This is an async call, but right now since the data is stored in localStorage, it calls the callback right away.
 
 Once the accounts are returned to the callback, an instance of the AccountPanel
 widget is created for each account.
@@ -147,13 +145,13 @@ parsed with the blade/jig template engine. [Some notes on the template syntax](h
 Widgets can override some widget lifecycle methods from blade/Widget, like onRender
 (called after template render and injection into the DOM), to do their work. The
 widget approach is similar to [Dojo widgets](http://dojotoolkit.org/reference-guide/dijit/_Widget.html),
-but much more limited and do not depend on Dojo.
+but much more limited and does not depend on Dojo.
 
 AccountPanel uses instances of [Contacts](https://github.com/mozilla/f1/blob/develop/web/dev/scripts/Contacts.js)
 and [AutoComplete](https://github.com/mozilla/f1/blob/develop/web/dev/scripts/Contacts.js) to handle retrieving contacts and then showing
-an HTML autocomplete based on that data. Contacts is responsible for calling the server API to retreive and
+an HTML autocomplete based on that data. Contacts is responsible for calling the server API to retrieve and
 update contacts. It uses the accounts.getData() and accounts.setData() calls to fetch/store the contacts
-associated with the account information.
+associated with an account.
 
 #### dispatch
 
@@ -165,8 +163,7 @@ dispatch.pub() to talk to the add-on, and to other components in the web app, an
 via dispatch.sub().
 
 For instance, whenever the options change for a page (because the user is looking at a new URL),
-there is a dispatch.pub("optionsChanged", data) call done. AccountPanel subscribes to "optionsChanged"
-topic events, so it will know to update its form with correct page data.
+there is a dispatch.pub("optionsChanged", data) call done by index.js. AccountPanel subscribes to "optionsChanged" topic events, so it will know to update its form with correct page data.
 
 AccountPanel then does a dispatch.pub('sendMessage', data) call when the user has
 clicked the **share** button. index.js has subscribed to that topic, and it will take the data object
@@ -187,5 +184,5 @@ In the [services](https://github.com/mozilla/f1/blob/develop/web/dev/scripts/dis
 module, some services have an **overlays** property, mapping the default module name
 to service-specific module name.
 
-index.js looks at the overlays to determine the correct module to use for an AccountPanel instance,
-and AccountPanel.js uses the overlays to find the right module to use for a Contacts instance.
+index.js users the overlays in services to build up a **panelOverlayMap** and uses that to determine the correct module to use for an AccountPanel instance,
+and AccountPanel.js uses **this.svc.overlays** to find the right module to use for a Contacts instance.
