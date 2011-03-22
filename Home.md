@@ -1,11 +1,24 @@
-These pages might be useful for developers interested in F1
+**F1 Discussion**
 
-  * [[navigator share api]] for the JavaScript navigator.share() proposal
-  * [[Addon Web Data API: v0]]
-  * [[Page Meta Properties]] for the <meta> tag information sites need
+* [General](http://groups.google.com/group/mozilla-labs)
+* [F1 Feedback](http://feedback.mozillalabs.com/forums/107731-mozilla-f1)
+* [Developer](https://wiki.mozilla.org/Services/services-dev) _moderated list_
+
+**Documentation**
+
+For web site owners
+
+  * [[Page Meta Properties]] for the `<meta>` tag information sites require
+
+For those interested in developing F1
+
   * [[Repositories]]
   * [[Patch and Review workflow]]
-  * [[Testing-Plan]] Our overall testing approach
-  * [[Manual-Test-Plan]] Manual test plan
+    * [[Testing-Plan]] Our overall testing approach
+    * [[Addon Web Data API: v0]]
+  * [[Manual-Test-Plan]] Our old manual test plan for releases
 
-We also have an internal [[Task List]] that isn't interesting
+For those interested in the standardized `(Share)` button
+
+  * [[navigator share api]] for the JavaScript `navigator.share()` proposal
+
