@@ -23,8 +23,8 @@ Changes to the ``develop`` branch that haven't been reviewed will be backed out 
 3. Given r+, either the original author or the reviewer merges the ``bug/123456`` branch to ``develop`` *with these options*:
 > * an explicit merge commit (no fast fowarding)
 > * an explicit log message according to the Mozilla conventions (copy the bug number and bug title from Bugzilla and append r=reviewer)
-
 Example: ``git merge --no-ff -m "Bug 123456 - Frobnicate the blerghmark into the pabblargh. r=somebody" bug/123456``
+4. Paste a link to the merge changeset into the corresponding bug and mark the bug as RESOLVED FIXED.
 
 ## Who can review?
 
