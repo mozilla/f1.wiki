@@ -25,6 +25,7 @@ Changes to the ``develop`` branch that haven't been reviewed will be backed out 
 > * an explicit log message according to the Mozilla conventions (copy the bug number and bug title from Bugzilla and append r=reviewer)
 Example: ``git merge --no-ff -m "Bug 123456 - Frobnicate the blerghmark into the pabblargh. r=somebody" bug/123456``
 4. Paste a link to the merge changeset into the corresponding bug and mark the bug as RESOLVED FIXED.
+5. Remove the ``bug/123456`` branch from GitHub with ``git push origin :bug/123456``
 
 Be sure to delete the branch locally and on the server after it has been merged:
 
