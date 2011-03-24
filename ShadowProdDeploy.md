@@ -13,10 +13,10 @@ NOTIFY ADD-ON FOLKS OF IMMINENT RELEASE to get a review of the addon. Contact jo
 * git checkout develop
 * git pull origin develop
 * git flow release start 0.0.0
-* bump version number in Makefile
+* bump version number in setup.py
 * make web
 * git add web/0.0.0
-* git commit -a -m "versioned resources for release" (to get changes in setup.py, production.ini, staging.ini, Makefile and web/0.0.0)
+* git commit -a -m "versioned resources for release" (to get changes in setup.py, production.ini, staging.ini, and web/0.0.0)
 * git tag -am "Release 0.0.0" 0.0.0
 * git flow release finish '0.0.0'
 * git checkout develop
