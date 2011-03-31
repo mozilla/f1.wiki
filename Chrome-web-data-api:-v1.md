@@ -167,6 +167,8 @@ storeGetReturn is a callback sent to the web content after the web content has c
 
 ### storeNotifyChange
 
-Data: string, the key that changed
+Data: Object:
+* **key**: string
+* **value**: object
 
 Whenever a key value is changed, the chrome notifies content using storeNotifyChange.
