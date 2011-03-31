@@ -15,7 +15,8 @@ For those interested in developing F1
   * [[Repositories]]
   * [[Patch and Review workflow]]
     * [[Testing-Plan]] Our overall testing approach
-    * [[Addon Web Data API: v0]]
+    * [[Chrome Web Data API: v0]]
+    * [[Chrome Web Data API: v1]]
     * [[Web App Structure]]
     * [Server API](https://wiki.mozilla.org/Services/F1/Server/API)
   * [[Manual-Test-Plan]] Our old manual test plan for releases
