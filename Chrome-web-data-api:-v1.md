@@ -41,7 +41,7 @@ Messages passed from chrome to the web can be found in the ``resource://services
 
 Data: none
 
-TODO
+This is called when the web content in the share panel is done loading and ready to receive post message calls from chrome.  This is after any javascript initialization during the onload event in the web content.  
 
 ### sizeToContent
 
