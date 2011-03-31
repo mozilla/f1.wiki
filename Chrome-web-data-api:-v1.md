@@ -108,7 +108,7 @@ Data: String. The image URL to use in generating the preview.
 
 Email-based services can send an image preview of the page by using a base64-based data: URL for an image tag in the email. Sometimes this base64 data is not immediately available because the page being shared has specified an URL to an image that can represent the page. In that case, if the user has configured an email service, this message will be sent to the addon. See **base64Preview** message for more information.
 
-## Messages From Addon
+## Messages From Chrome
 
 ### shareState
 
@@ -127,11 +127,3 @@ This message is a response to the **getShareState** message sent from the web ap
 Data: String. A data: URL for the base64 preview of a page.
 
 This message is a response to the **generateBase64Preview** message sent from the web app. It sends a base64 data: URL of a preview of the page, or image that the page specifies as a representation of the page. Only used when sharing a page with an email service, so that a picture can be embedded in the email. It is an async operation to generate the preview, and it is only needed if the user has configured a mail service. Therefore, the creation of the page share options avoids doing this work up front to help speed up the response time for displaying the correct share information.
-
-## Action Items
-
-* [Bug 642658]((https://bugzilla.mozilla.org/show_bug.cgi?id=642658): Convert fragment ID initialization to postMessage (part of v1 of the data API work).
-    * Just use the getShareState and shareState for this info? Just have the addon always send shareState on a page change.
-* [Bug 643005](https://bugzilla.mozilla.org/show_bug.cgi?id=643005): The addon should create a whitelist of messages it accepts instead of using a property name check on the sharePanel object, since that object has other private properties which should not be callable from the web app.
-* [Bug 643008](https://bugzilla.mozilla.org/show_bug.cgi?id=643008): Convert updateStatus to use an object with named properties instead of an array.
-* [Bug 643010](https://bugzilla.mozilla.org/show_bug.cgi?id=643010): The addon needs to be sure the addEventListener("message") work is done each time the web app content reloads, which happens occasionally as it tries to update itself. Right now window.addEventListener is used. See if this works across page refreshes, and if so, only do the addEventListener work once.
