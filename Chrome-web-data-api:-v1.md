@@ -135,26 +135,26 @@ The chrome storage api is meant to mimic localStorage in web content, but using 
 
 ## Message From Web
 
-### chromestore_get(key)
+### chromestoreGet(key)
 
-**chromestore_get**:
+**chromestoreGet**:
 
 * **key**: string
 
-The web content requests a value for key from chrome storage.  chrome storage will callback to the web content using webstore.set below.  If the key is not available, the value returned to web content will be NULL.
+The web content requests a value for key from chrome storage.  chrome storage will callback to the web content using webstoreSet below.  If the key is not available, the value returned to web content will be NULL.
 
-### chromestore_set(key, value)
+### chromestoreSet(key, value)
 
-**chromestore_set**:
+**chromestoreSet**:
 
 * **key**: string
 * **value**: object
 
 The web content requests a value be stored in chrome storage.
 
-### chromestore_remove(key)
+### chromestoreRemove(key)
 
-**chromestore_remove**:
+**chromestoreRemove**:
 
 * **key**: string
 
@@ -162,18 +162,18 @@ The web content requests a value be deleted in chrome storage.
 
 ## Message From Content
 
-### webstore_set(key, value)
+### webstoreSet(key, value)
 
-**webstore_set**:
+**webstoreSet**:
 
 * **key**: string
 * **value**: object
 
-webstore.set is a callback sent to the web content after the web content has called chromestore.get
+webstoreSet is a callback sent to the web content after the web content has called chromestoreGet
 
-### webstore_notifyChange(key)
+### webstoreNotifyChange(key)
 
-**webstore_notifyChange**:
+**webstoreNotifyChange**:
 
 * **key**: string
 
