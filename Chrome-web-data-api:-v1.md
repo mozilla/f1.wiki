@@ -4,7 +4,7 @@ The Firefox chrome code and the share web app communicate with each other via [p
 
 ## Message Structure
 
-The messages passed via postMessage between the addon and web are JSON messages with the following properties:
+The messages passed via postMessage between chrome and web are JSON messages with the following properties:
 
 * **topic**: string with the message topic name.
 * **data**: JS Object that contains the data relevant to the topic.
@@ -31,9 +31,9 @@ dispatch.sub will only process message events that come from the exact domain of
 
 ## Message Passing
 
-Messages passed from the web to the addon can be found by looking for **dispatch.pub** in the web/dev directory. Some of the dispatch.pub messages are used just for web app communication, so the name of the topic in the dispatch.pub needs to be matched against the addon's **sharePanel** properties.
+Messages passed from the web to the chrome can be found by looking for **dispatch.pub** in the web/dev directory. Some of the dispatch.pub messages are used just for web app communication, so the name of the topic in the dispatch.pub needs to be matched against chrome's **sharePanel** properties.
 
-Messages passed from the addon to the web can be found in the addon's panel.js file by looking for **postMessage**.
+Messages passed from chrome to the web can be found in the ``resource://services-share/panel.js`` file by looking for **postMessage**.
 
 ## Message From Web
 
@@ -47,7 +47,7 @@ TODO
 
 Data: none
 
-Asks the addon to resize the panel because the web app content size has changed. The panel inspects the size of the web app content and changes the panel size accordingly.
+Asks chrome to resize the panel because the web app content size has changed. The panel inspects the size of the web app content and changes the panel size accordingly.
 
 ### hide
 
@@ -69,7 +69,7 @@ Data: Array, where the following array positions have values:
     * 0: SHARE_DONE
     * 1: SHARE_START
     * 2: SHARE_ERROR
-* **1**: statusId, a String. An opaque string for the addon, but it represents the DOM ID of the element that has the right status message to show the user, used primarily for errors.
+* **1**: statusId, a String. An opaque string for chrome, but it represents the DOM ID of the element that has the right status message to show the user, used primarily for errors.
 * **2**: message, a String. If an error, this message will be the error message.
 * **3**: url, a String. The URL that was shared.
 
@@ -93,20 +93,20 @@ The domain, username and userid taken together form a unique identifier for whic
 
 Data: Object:
 
-* **name**: String. The preference ID. Just the last dot-part of the preference name. The addon will prepend **"extensions." + FFSHARE_EXT_ID + "."** to the name before calling Application.prefs.setValue().
+* **name**: String. The preference ID (not including the pref branch prefix)
 * **value**: variable. The value for the pref.
 
 ### getShareState
 
 Data: none
 
-Asks the addon for the current shareState for the page. This is useful for when the web app needs to restore correctly from an error. The panel is usually hidden when the share error occurs, and the user may have changed tabs. So the addon remembers any error state and other info about the page in a shareState variable that is stored per-browser tab. This data is only stored in memory, it is removed on browser window close, or if there is a successful share. See **shareState** message from the addon for more info on the structure of the shareState data.
+Asks chrome for the current shareState for the page. This is useful for when the web app needs to restore correctly from an error. The panel is usually hidden when the share error occurs, and the user may have changed tabs. So the chrome remembers any error state and other info about the page in a shareState variable that is stored per-browser tab. This data is only stored in memory, it is removed on browser window close, or if there is a successful share. See **shareState** message from chrome for more info on the structure of the shareState data.
 
 ### generateBase64Preview
 
 Data: String. The image URL to use in generating the preview.
 
-Email-based services can send an image preview of the page by using a base64-based data: URL for an image tag in the email. Sometimes this base64 data is not immediately available because the page being shared has specified an URL to an image that can represent the page. In that case, if the user has configured an email service, this message will be sent to the addon. See **base64Preview** message for more information.
+Email-based services can send an image preview of the page by using a base64-based data: URL for an image tag in the email. Sometimes this base64 data is not immediately available because the page being shared has specified an URL to an image that can represent the page. In that case, if the user has configured an email service, this message will be sent to chrome. See **base64Preview** message for more information.
 
 ## Messages From Chrome
 
@@ -120,7 +120,7 @@ This message is a response to the **getShareState** message sent from the web ap
 
 * **options**: Object. The JS object representation of the options passed to the web app via the fragment ID.
 * **status**: Number. One of the SHARE_STATE values. See **updateStatus** for the values of SHARE_STATE.
-* **open**: Boolean. Indicates if the panel should be open for the current tab. Not used in the web app, but used by the addon.
+* **open**: Boolean. Indicates if the panel should be open for the current tab. Not used in the web app, but used by chrome.
 
 ### base64Preview
 
