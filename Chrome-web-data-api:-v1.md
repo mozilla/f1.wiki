@@ -127,3 +127,56 @@ This message is a response to the **getShareState** message sent from the web ap
 Data: String. A data: URL for the base64 preview of a page.
 
 This message is a response to the **generateBase64Preview** message sent from the web app. It sends a base64 data: URL of a preview of the page, or image that the page specifies as a representation of the page. Only used when sharing a page with an email service, so that a picture can be embedded in the email. It is an async operation to generate the preview, and it is only needed if the user has configured a mail service. Therefore, the creation of the page share options avoids doing this work up front to help speed up the response time for displaying the correct share information.
+
+
+## Chrome Storage API
+
+The chrome storage api is meant to mimic localStorage in web content, but using post messaging to pass the data from web content into chrome where it is actually stored.  Chrome storage is a key/value storage system.  In all api calls for chrome storage, key is a string, value is any javascript object (generally a list or object)
+
+## Message From Web
+
+### chromestore.get(key)
+
+**chromestore.get**:
+
+* **key**: string
+
+The web content requests a value for key from chrome storage.  chrome storage will callback to the web content using webstore.set below.  If the key is not available, the value returned to web content will be NULL.
+
+### chromestore.set(key, value)
+
+**chromestore.set**:
+
+* **key**: string
+* **value**: object
+
+The web content requests a value be stored in chrome storage.
+
+### chromestore.remove(key)
+
+**chromestore.remove**:
+
+* **key**: string
+
+The web content requests a value be deleted in chrome storage.
+
+## Message From Content
+
+### webstore.set(key, value)
+
+**webstore.set**:
+
+* **key**: string
+* **value**: object
+
+webstore.set is a callback sent to the web content after the web content has called chromestore.get
+
+### webstore.notifyChange(key)
+
+**webstore.notifyChange**:
+
+* **key**: string
+
+Whenever a key value is changed, the chrome notifies content using notifyChange.
+
+
