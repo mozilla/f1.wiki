@@ -13,21 +13,19 @@ So a topic publication can only have one item of data passed to it. However, tha
 
 ## Initialization
 
-### Addon
+### Chrome
 
-The Addon creates a <browser> element inside the panel to hold the web app UI. The addon observes "content-document-global-created", and when the observer fires, the addon tests the event to see if it was for the URL that matches the share web app URL. 
+Chrome creates a <browser> element inside the panel to hold the web app UI and loads the web app. Once that's loaded, it uses ``browser.contentWindow.wrappedJSObject.addEventListener("message", function (evt) {})`` to register a message listener for the web content.
 
-If the URL matches, then browser.contentWindow.wrappedJSObject.addEventListener("message", function (evt) {}) to register a message listener for the web content.
+The chrome will only process message events if the ``event.origin`` matches the start of the share URL.
 
-The Addon will only process message events if the event.origin matches the start of the share URL.
+Since the chrome is listening to any message event in the web app, and the web app uses postMessage to communicate amongst its JS modules and windows (like the OAUTH window), the chrome will only process a set of whitelisted messages.
 
-Since the addon is listening to any message event in the web app, and the web app uses postMessage to communicate amongst its JS modules and windows (like the OAUTH window), the addon will only process messages where the **topic** matches a property name on the **sharePanel** object. However, there are some properties on sharePanel that it does not make sense for the web app to be able to call, so in v1 of the API, a white list of allowed **topic** messages should be used.
-
-See the addon's panel.js file for the implementation.
+See the ``resource://services-share/panel.js`` file for the implementation.
 
 ### Web
 
-The web app loads the "dispatch" module from scripts/dispatch.js, and calls dispatch.sub() to listen to specific messages. dispatch attaches listeners to postMessage that are unique to each call to dispatch.sub. This is done to avoid errors from any other subscription from stopping code execution flow of other subscriptions.
+The web app loads the "dispatch" module from ``scripts/dispatch.js``, and calls ``dispatch.sub()`` to listen to specific messages. dispatch attaches listeners to postMessage that are unique to each call to dispatch.sub. This is done to avoid errors from any other subscription from stopping code execution flow of other subscriptions.
 
 dispatch.sub will only process message events that come from the exact domain of the page that loaded dispatch, or from "chrome://browser". There is an optional targetOrigin argument to dispatch.sub() that can be passed, which is useful for listening to the OAUTH window results, but the main point is that a message event.origin check is always done.
 
@@ -38,6 +36,12 @@ Messages passed from the web to the addon can be found by looking for **dispatch
 Messages passed from the addon to the web can be found in the addon's panel.js file by looking for **postMessage**.
 
 ## Message From Web
+
+### panelReady
+
+Data: none
+
+TODO
 
 ### sizeToContent
 
