@@ -144,6 +144,7 @@ The web content requests a value for key from chrome storage.  chrome storage wi
 ### storeSet
 
 Data: Object:
+
 * **key**: string
 * **value**: object
 
@@ -160,6 +161,7 @@ The web content requests a value be deleted in chrome storage.
 ### storeGetReturn
 
 Data: Object:
+
 * **key**: string
 * **value**: object
 
@@ -168,7 +170,8 @@ storeGetReturn is a callback sent to the web content after the web content has c
 ### storeNotifyChange
 
 Data: Object:
+
 * **key**: string
 * **value**: object
 
-Whenever a key value is changed, the chrome notifies content using storeNotifyChange.
+Whenever a key value is changed, the chrome notifies content using storeNotifyChange. This includes key removals (in which case **value** will be ``null``)
