@@ -183,21 +183,9 @@ Whenever a key value is changed, the chrome notifies content using storeNotifyCh
 
 Get all accounts
 
-### accountClearAll
-
-Clear all accounts
-
-### accountGet
-
-Get a specific account
-
 ### accountUpdate
 
 Update a specific account
-
-### accountRemove
-
-Remove a specific account
 
 ### accountGetData
 
@@ -207,6 +195,32 @@ Gets auxiliary data associated with an account.
 
 Sets auxiliary data associated with an account.
 
-### accountClearData
+## Account storage component API (in chrome)
 
-Clear auxiliary data associated with an account.
+### getAll
+
+Get all accounts
+
+### clearAll
+
+Clear all accounts
+
+### get
+
+Get a specific account
+
+### update
+
+Update a specific account
+
+### remove
+
+Remove a specific account
+
+### getData
+
+Gets auxiliary data associated with an account.
+
+### setData
+
+Sets auxiliary data associated with an account.
