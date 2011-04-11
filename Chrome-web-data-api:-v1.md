@@ -175,3 +175,38 @@ Data: Object:
 * **value**: object
 
 Whenever a key value is changed, the chrome notifies content using storeNotifyChange. This includes key removals (in which case **value** will be ``null``)
+
+
+## Account Storage API (DRAFT -- to replace Chrome Storage API)
+
+### accountGetAll
+
+Get all accounts
+
+### accountClearAll
+
+Clear all accounts
+
+### accountGet
+
+Get a specific account
+
+### accountUpdate
+
+Update a specific account
+
+### accountRemove
+
+Remove a specific account
+
+### accountGetData
+
+Gets auxiliary data associated with an account.
+
+### accountSetData
+
+Sets auxiliary data associated with an account.
+
+### accountClearData
+
+Clear auxiliary data associated with an account.
