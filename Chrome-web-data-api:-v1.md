@@ -156,6 +156,10 @@ Data: string, the key to be removed
 
 The web content requests a value be deleted in chrome storage.
 
+### storeRemoveAll
+
+The web content requests that the entire chrome storage is wiped.
+
 ## Message From Content
 
 ### storeGetReturn
