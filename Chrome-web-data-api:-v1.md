@@ -179,3 +179,7 @@ Data: Object:
 * **value**: object
 
 Whenever a key value is changed, the chrome notifies content using storeNotifyChange. This includes key removals (in which case **value** will be ``null``)
+
+### storeNotifyCleared
+
+When the store has been cleared. Sent as a response to storeRemoveAll.
