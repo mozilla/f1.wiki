@@ -160,7 +160,7 @@ The web content requests a value be deleted in chrome storage.
 
 The web content requests that the entire chrome storage is wiped.
 
-## Message From Content
+## Message From Chrome
 
 ### storeGetReturn
 
