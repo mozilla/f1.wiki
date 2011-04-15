@@ -49,6 +49,12 @@ Data: none
 
 Asks chrome to resize the panel because the web app content size has changed. The panel inspects the size of the web app content and changes the panel size accordingly.
 
+### openPrefs
+
+Data: none
+
+Asks chrome to open the preferences dialog.
+
 ### hide
 
 Data: none
